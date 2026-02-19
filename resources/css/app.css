@@ -1,0 +1,42 @@
+@import 'tailwindcss';
+
+@theme {
+    /* zinc */
+    --color-brand-bg:               oklch(14.1% 0.005 285.823);
+    --color-brand-border:           oklch(35% 0.006 286.033);
+    --color-brand:                  oklch(35% 0.006 286.033);
+    --color-brand-hover:            oklch(37% 0.013 285.805);
+    --color-brand-active:           oklch(40% 0.017 285.786);
+    --color-brand-disabled:         oklch(40% 0.017 285.786);
+    --color-brand-text:             oklch(96.7% 0.001 286.375);
+    --color-brand-text-muted:       oklch(87.1% 0.006 286.286);
+    --color-brand-outline:          oklch(96.7% 0.001 286.375);
+    --color-brand-accent:           oklch(43.7% 0.078 188.216);
+    --color-brand-accent-hover:     oklch(51.1% 0.096 186.391);
+    --color-brand-accent-disabled:  oklch(38.6% 0.063 188.416);
+
+    --color-brand-modal-bg:         oklch(14.1% 0.005 285.823);
+    --color-brand-modal:            oklch(22% 0.006 286.033);
+    --color-brand-modal-2:          oklch(24% 0.006 286.033);
+    --color-brand-modal-3:          oklch(26% 0.013 285.805);
+
+    --color-brand-success:          oklch(52.7% 0.154 150.069);
+    --color-brand-warning:          oklch(74% 0.162 75.834);
+    --color-brand-fail:             oklch(50.5% 0.213 27.518);
+    --color-brand-fail-hover:       oklch(57.5% 0.213 27.518);
+
+    --breakpoint-3xl:               112rem;
+    --breakpoint-4xl:               128rem;
+    --breakpoint-5xl:               144rem;
+
+    --color-disabled-default:       oklch(40.17% 0.017 285.63);
+}
+
+@layer base {
+    * {
+        @apply border-brand-border;
+    }
+    body {
+        @apply bg-brand-bg text-brand-text;
+    }
+}
