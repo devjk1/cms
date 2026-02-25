@@ -2,10 +2,6 @@
 
 namespace App\Providers;
 
-use App\Actions\Fortify\CreateNewUser;
-use App\Actions\Fortify\ResetUserPassword;
-use App\Actions\Fortify\UpdateUserPassword;
-use App\Actions\Fortify\UpdateUserProfileInformation;
 use Illuminate\Cache\RateLimiting\Limit;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\RateLimiter;
@@ -13,7 +9,6 @@ use Illuminate\Support\Facades\Route;
 use Illuminate\Support\ServiceProvider;
 use Illuminate\Support\Str;
 use Inertia\Inertia;
-use Laravel\Fortify\Actions\RedirectIfTwoFactorAuthenticatable;
 use Laravel\Fortify\Fortify;
 
 class FortifyServiceProvider extends ServiceProvider
@@ -37,11 +32,11 @@ class FortifyServiceProvider extends ServiceProvider
                 'status'            => $request->session()->get('status'),
             ]);
         });
-        Fortify::requestPasswordResetLinkView(function (Request $request) {
-            return Inertia::render('auth/ForgotPassword', [
-                'status' => $request->session()->get('status'),
-            ]);
-        });
+//        Fortify::requestPasswordResetLinkView(function (Request $request) {
+//            return Inertia::render('auth/ForgotPassword', [
+//                'status' => $request->session()->get('status'),
+//            ]);
+//        });
 //        Fortify::resetUserPasswordsUsing(ResetUserPassword::class);
 //        Fortify::updateUserPasswordsUsing(UpdateUserPassword::class);
 //        Fortify::updateUserProfileInformationUsing(UpdateUserProfileInformation::class);

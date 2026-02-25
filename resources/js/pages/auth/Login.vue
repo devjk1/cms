@@ -4,7 +4,7 @@ import FormInput from "@/components/form/FormInput.vue";
 import TableError from "@/components/table/TableError.vue";
 import TableLabel from "@/components/table/TableLabel.vue";
 import AuthLayout from "@/layouts/AuthLayout.vue";
-import { Head, Link, useForm } from "@inertiajs/vue3";
+import { Head, useForm } from "@inertiajs/vue3";
 import { LoaderCircle } from "lucide-vue-next";
 
 defineProps<{
@@ -65,20 +65,6 @@ const submit = () => {
                 </div>
 
                 <div class="grid gap-2">
-                    <div class="flex items-center justify-between">
-                        <TableLabel
-                            id="password"
-                            name="Password"
-                        />
-                        <Link
-                            v-if="canResetPassword"
-                            :href="route('password.request')"
-                            class="text-xs underline"
-                            :tabindex="5"
-                        >
-                            Forgot password?
-                        </Link>
-                    </div>
                     <FormInput
                         v-model="form.password"
                         id="password"
