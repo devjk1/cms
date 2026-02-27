@@ -1,4 +1,5 @@
 <script setup>
+import { LoaderCircle } from "lucide-vue-next";
 import { useConferences } from "@/composables/conferences.js";
 import { useJournals } from "@/composables/journals.js";
 import { useSources } from "@/composables/sources.js";
@@ -86,6 +87,7 @@ const emit = defineEmits([
 const model = defineModel();
 const data = ref([]);
 const showingData = ref(false);
+const loading = ref(false);
 const setModel = (name) => model.value = name;
 const searchInputDropdownId = computed(() => {
     return `${props.id}-dropdown`;
@@ -93,19 +95,71 @@ const searchInputDropdownId = computed(() => {
 const setData = async (search) => {
     if (search) {
         try {
-            if (props.type === "sources") data.value = await searchSources(search);
-            else if (props.type === "tags") data.value = await searchTags(search);
-            else if (props.type === "authors") data.value = await searchAuthors(search);
-            else if (props.type === "editors") data.value = await searchEditors(search);
-            else if (props.type === "publishers") data.value = await searchPublishers(search);
-            else if (props.type === "conferences") data.value = await searchConferences(search);
-            else if (props.type === "journals") data.value = await searchJournals(search);
-            else if (props.type === "audios") data.value = await searchAudios(search);
-            else if (props.type === "pdfs") data.value = await searchPdfs(search);
-            else if (props.type === "images") data.value = await searchImages(search);
-            else if (props.type === "locations") data.value = await searchLocations(search);
-            else if (props.type === "states") data.value = await searchStates(search);
-            else if (props.type === "countries") data.value = await searchCountries(search);
+            if (props.type === "sources") {
+                loading.value = true;
+                data.value = await searchSources(search);
+                loading.value = false;
+            }
+            else if (props.type === "tags") {
+                loading.value = true;
+                data.value = await searchTags(search);
+                loading.value = false;
+            }
+            else if (props.type === "authors") {
+                loading.value = true;
+                data.value = await searchAuthors(search);
+                loading.value = false;
+            }
+            else if (props.type === "editors") {
+                loading.value = true;
+                data.value = await searchEditors(search);
+                loading.value = false;
+            }
+            else if (props.type === "publishers") {
+                loading.value = true;
+                data.value = await searchPublishers(search);
+                loading.value = false;
+            }
+            else if (props.type === "conferences") {
+                loading.value = true;
+                data.value = await searchConferences(search);
+                loading.value = false;
+            }
+            else if (props.type === "journals") {
+                loading.value = true;
+                data.value = await searchJournals(search);
+                loading.value = false;
+            }
+            else if (props.type === "audios") {
+                loading.value = true;
+                data.value = await searchAudios(search);
+                loading.value = false;
+            }
+            else if (props.type === "pdfs") {
+                loading.value = true;
+                data.value = await searchPdfs(search);
+                loading.value = false;
+            }
+            else if (props.type === "images") {
+                loading.value = true;
+                data.value = await searchImages(search);
+                loading.value = false;
+            }
+            else if (props.type === "locations") {
+                loading.value = true;
+                data.value = await searchLocations(search);
+                loading.value = false;
+            }
+            else if (props.type === "states") {
+                loading.value = true;
+                data.value = await searchStates(search);
+                loading.value = false;
+            }
+            else if (props.type === "countries") {
+                loading.value = true;
+                data.value = await searchCountries(search);
+                loading.value = false;
+            }
             showingData.value = true;
         } catch (error) {
             // console.log(error);
@@ -213,13 +267,17 @@ const searchCountriesLabel = (country) => {
             :class="[!!disabled ? 'bg-brand-disabled' : '']"
         />
         <button
-            v-if="resetButton"
+            v-show="resetButton && !loading"
             @click="setTag('')"
             :disabled="disabled"
             class="absolute inset-y-0 right-0 mr-1 cursor-pointer"
         >
             <XMark class="size-4" />
         </button>
+        <LoaderCircle
+            v-show="loading"
+            class="absolute inset-y-0 right-0 mr-1 mt-1 cursor-pointer h-5 w-5 animate-spin"
+        />
 
         <div
             v-show="showingData"
