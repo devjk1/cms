@@ -7,6 +7,7 @@ import MainSection from "@/layouts/MainSection.vue";
 import { Head, router, useForm } from "@inertiajs/vue3";
 import { watch } from "vue";
 import CardPage from "@/components/CardPage.vue";
+import debounce from "lodash-es/debounce";
 
 const props = defineProps({
     pages: {
@@ -27,9 +28,9 @@ const form = useForm({
 });
 watch(
     form,
-    () => {
+    debounce(function () {
         router.get(route("home"), form, { preserveState: true });
-    },
+    }, 500),
     { deep: true },
 );
 const searchPageTags = (tag) => {
