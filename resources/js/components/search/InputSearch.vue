@@ -22,6 +22,7 @@ import { computed, ref } from "vue";
 import XMark from "@/components/svg/XMark.vue";
 import InputBase from "@/components/input/InputBase.vue";
 import ButtonOption from "@/components/button/ButtonOption.vue";
+import debounce from "lodash-es/debounce";
 const { sourceExtraDetails } = useSources();
 const { conferenceExtraDetails } = useConferences();
 const { journalExtraDetails } = useJournals();
@@ -66,6 +67,11 @@ const props = defineProps({
     disabled: {
         type: [Boolean, Number],
         required: false,
+    },
+    debounceDelay: {
+        type: Number,
+        required: false,
+        default: 0,
     },
 });
 const emit = defineEmits([
@@ -253,13 +259,16 @@ const searchStatesLabel = (state) => {
 const searchCountriesLabel = (country) => {
     return country.name;
 };
+const onInput = debounce((data) => {
+    setData(data)
+}, props.debounceDelay);
 </script>
 
 <template>
     <div class="relative">
         <InputBase
             v-model="model"
-            @input="setData($event.target.value)"
+            @input="onInput($event.target.value)"
             @focus="showData"
             :id="id"
             :disabled="!!disabled"

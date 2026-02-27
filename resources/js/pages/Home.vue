@@ -64,6 +64,7 @@ const searchPageTags = (tag) => {
                     id="search-tags"
                     placeholder="Search by Tag . . ."
                     :reset-button="true"
+                    :debounce-delay="debounceDelay"
                 />
             </div>
 
