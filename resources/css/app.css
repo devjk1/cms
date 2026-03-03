@@ -39,4 +39,54 @@
     body {
         @apply bg-brand-bg text-brand-text;
     }
+    .editor p:not(li > p) {
+        margin-bottom: 1rem;
+        text-indent: 2rem;
+    }
+    .editor ol > li {
+        list-style-type: decimal;
+        margin-left: 2rem;
+    }
+    .editor ul > li {
+        list-style-type: disc;
+        margin-left: 2rem;
+    }
+    .editor ol > li:last-child {
+        margin-bottom: 1rem;
+    }
+    .editor ul > li:last-child {
+        margin-bottom: 1rem;
+    }
+    .editor h1 {
+        margin-bottom: 1rem;
+        font-size: 1.4rem;
+    }
+    .editor h2 {
+        margin-bottom: 1rem;
+        font-size: 1.2rem;
+    }
+    .editor h3 {
+        margin-bottom: 1rem;
+        font-size: 1.1rem;
+    }
+    .editor blockquote {
+        border-left: 0.25rem solid #ccc;
+        margin-top: 2rem;
+        margin-bottom: 2rem;
+        padding-top: 1rem;
+        padding-bottom: 1rem;
+        padding-left: 3rem;
+        quotes: "\201C""\201D""\2018""\2019";
+    }
+    .editor blockquote:before {
+        color: #ccc;
+        content: open-quote;
+        font-size: 2rem;
+        line-height: 0.1em;
+        margin-right: 0.25em;
+        vertical-align: -0.4rem;
+    }
+    .editor blockquote p {
+        display: inline;
+    }
 }
