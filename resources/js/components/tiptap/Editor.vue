@@ -252,18 +252,23 @@ const CitationNode = Node.create({
                     attributes["data-type"] = "citation";
                     attributes["data-duplicate"] = false;
                     attributes["data-label"] = props.citationPosition + 1;
-                    emit("addCitation");
-                    return commands.insertContent({
-                        type: "citation",
-                        attrs: {
-                            class: attributes.class,
-                            href: attributes.href,
-                            "data-position": attributes["data-position"],
-                            "data-type": attributes["data-type"],
-                            "data-duplicate": attributes["data-duplicate"],
-                            "data-label": attributes["data-label"],
-                        },
-                    });
+                    // only insert Citation Node if there is no selection
+                    const { state } = editor.value;
+                    const isSelection = state.selection.$from.pos === state.selection.$to.pos;
+                    if (isSelection) {
+                        emit("addCitation");
+                        return commands.insertContent({
+                            type: "citation",
+                            attrs: {
+                                class: attributes.class,
+                                href: attributes.href,
+                                "data-position": attributes["data-position"],
+                                "data-type": attributes["data-type"],
+                                "data-duplicate": attributes["data-duplicate"],
+                                "data-label": attributes["data-label"],
+                            },
+                        });
+                    }
                 },
             addCitationDuplicate:
                 (attributes) =>
@@ -276,18 +281,22 @@ const CitationNode = Node.create({
                         attributes["data-type"] = "citation";
                         attributes["data-duplicate"] = true;
                         attributes["data-label"] = position + 1;
-
-                        return commands.insertContent({
-                            type: "citation",
-                            attrs: {
-                                class: attributes.class,
-                                href: attributes.href,
-                                "data-position": attributes["data-position"],
-                                "data-type": attributes["data-type"],
-                                "data-duplicate": attributes["data-duplicate"],
-                                "data-label": attributes["data-label"],
-                            },
-                        });
+                        // only insert Duplicate Citation Node if there is no selection
+                        const { state } = editor.value;
+                        const isSelection = state.selection.$from.pos === state.selection.$to.pos;
+                        if (isSelection) {
+                            return commands.insertContent({
+                                type: "citation",
+                                attrs: {
+                                    class: attributes.class,
+                                    href: attributes.href,
+                                    "data-position": attributes["data-position"],
+                                    "data-type": attributes["data-type"],
+                                    "data-duplicate": attributes["data-duplicate"],
+                                    "data-label": attributes["data-label"],
+                                },
+                            });
+                        }
                     }
                 },
         };
