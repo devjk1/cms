@@ -14,17 +14,15 @@ import UnderlineMark from "@/components/svg/UnderlineMark.vue";
 import { findChildren } from "@tiptap/core";
 import { Blockquote } from "@tiptap/extension-blockquote";
 import { Bold } from "@tiptap/extension-bold";
-import { BulletList } from "@tiptap/extension-bullet-list";
 import { Document } from "@tiptap/extension-document";
 import { Heading } from "@tiptap/extension-heading";
 import { Italic } from "@tiptap/extension-italic";
-import { ListItem } from "@tiptap/extension-list-item";
-import { OrderedList } from "@tiptap/extension-ordered-list";
 import { Paragraph } from "@tiptap/extension-paragraph";
 import { Text } from "@tiptap/extension-text";
 import { Underline } from "@tiptap/extension-underline";
 import { Plugin, PluginKey } from "@tiptap/pm/state";
 import { EditorContent, Node, useEditor } from "@tiptap/vue-3";
+import { BulletList, OrderedList, ListItem } from "@tiptap/extension-list";
 import { computed, ref, watch } from "vue";
 import FormButtonControl from "@/components/form/FormButtonControl.vue";
 
@@ -254,18 +252,23 @@ const CitationNode = Node.create({
                     attributes["data-type"] = "citation";
                     attributes["data-duplicate"] = false;
                     attributes["data-label"] = props.citationPosition + 1;
-                    emit("addCitation");
-                    return commands.insertContent({
-                        type: "citation",
-                        attrs: {
-                            class: attributes.class,
-                            href: attributes.href,
-                            "data-position": attributes["data-position"],
-                            "data-type": attributes["data-type"],
-                            "data-duplicate": attributes["data-duplicate"],
-                            "data-label": attributes["data-label"],
-                        },
-                    });
+                    // only insert Citation Node if there is no selection
+                    const { state } = editor.value;
+                    const isSelection = state.selection.$from.pos === state.selection.$to.pos;
+                    if (isSelection) {
+                        emit("addCitation");
+                        return commands.insertContent({
+                            type: "citation",
+                            attrs: {
+                                class: attributes.class,
+                                href: attributes.href,
+                                "data-position": attributes["data-position"],
+                                "data-type": attributes["data-type"],
+                                "data-duplicate": attributes["data-duplicate"],
+                                "data-label": attributes["data-label"],
+                            },
+                        });
+                    }
                 },
             addCitationDuplicate:
                 (attributes) =>
@@ -278,18 +281,22 @@ const CitationNode = Node.create({
                         attributes["data-type"] = "citation";
                         attributes["data-duplicate"] = true;
                         attributes["data-label"] = position + 1;
-
-                        return commands.insertContent({
-                            type: "citation",
-                            attrs: {
-                                class: attributes.class,
-                                href: attributes.href,
-                                "data-position": attributes["data-position"],
-                                "data-type": attributes["data-type"],
-                                "data-duplicate": attributes["data-duplicate"],
-                                "data-label": attributes["data-label"],
-                            },
-                        });
+                        // only insert Duplicate Citation Node if there is no selection
+                        const { state } = editor.value;
+                        const isSelection = state.selection.$from.pos === state.selection.$to.pos;
+                        if (isSelection) {
+                            return commands.insertContent({
+                                type: "citation",
+                                attrs: {
+                                    class: attributes.class,
+                                    href: attributes.href,
+                                    "data-position": attributes["data-position"],
+                                    "data-type": attributes["data-type"],
+                                    "data-duplicate": attributes["data-duplicate"],
+                                    "data-label": attributes["data-label"],
+                                },
+                            });
+                        }
                     }
                 },
         };
@@ -332,8 +339,8 @@ const editor = useEditor({
     editorProps: {
         attributes: {
             class: props.type === "listItem"
-                ? "prose max-w-none px-2 rounded-sm border border-brand-outline focus:outline focus:outline-brand-outline"
-                : "prose max-w-none px-2 min-h-19 rounded-sm border border-brand-outline focus:outline focus:outline-brand-outline",
+                ? "editor max-w-none px-2 rounded-sm border border-brand-outline focus:outline focus:outline-brand-outline"
+                : "editor max-w-none px-2 min-h-19 rounded-sm border border-brand-outline focus:outline focus:outline-brand-outline",
         },
     },
 });

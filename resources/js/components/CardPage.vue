@@ -24,7 +24,7 @@ const props = defineProps({
 <template>
     <Link
         :href="href"
-        class="block outline-2 outline-brand rounded-sm p-2 hover:outline-brand-hover"
+        class="block outline-2 outline-brand rounded-sm p-8 hover:outline-brand-hover"
     >
         <div class="flex items-baseline gap-4">
             <span class="font-medium text-2xl">
@@ -36,7 +36,7 @@ const props = defineProps({
         </div>
         <div
             v-html="text"
-            class="prose max-w-none truncate mt-2 text-base"
+            class="max-h-18 overflow-hidden mt-2 text-base"
         ></div>
     </Link>
 </template>

@@ -30,7 +30,7 @@ class HomeController extends Controller
                         'parts',
                     ])
                     ->latest()
-                    ->paginate(10)
+                    ->paginate(5)
                     ->withQueryString()
             ),
             'search'    => $request->search,

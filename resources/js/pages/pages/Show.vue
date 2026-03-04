@@ -107,7 +107,7 @@ const hideNavigateToExternalLink = () => {
                     <div class="col-span-12">
                         <div
                             v-html="part.text"
-                            class="prose max-w-none indent-12"
+                            class="editor"
                         ></div>
                     </div>
                 </template>
@@ -116,7 +116,7 @@ const hideNavigateToExternalLink = () => {
                     <div class="col-span-12">
                         <div
                             v-html="part.text"
-                            class="prose max-w-none indent-12"
+                            class="editor"
                         ></div>
                     </div>
                     <div class="col-span-12 grid grid-cols-12 gap-4">
@@ -125,7 +125,6 @@ const hideNavigateToExternalLink = () => {
                                 <li
                                     v-if="listItem.text && listItem.text.length > listItemEmptyLength"
                                     v-html="listItem.text"
-                                    class="prose max-w-none"
                                     :style="partListItemStartEndStyle(list.position, listItem.position, part.partLists.length)"
                                 ></li>
                             </template>
@@ -137,7 +136,7 @@ const hideNavigateToExternalLink = () => {
                     <div class="col-span-4">
                         <div
                             v-html="part.text"
-                            class="prose max-w-none indent-12"
+                            class="editor"
                         ></div>
                     </div>
 
@@ -175,7 +174,7 @@ const hideNavigateToExternalLink = () => {
                     <div class="col-span-12">
                         <div
                             v-html="part.text"
-                            class="prose max-w-none indent-12"
+                            class="editor"
                         ></div>
                     </div>
 
@@ -204,7 +203,7 @@ const hideNavigateToExternalLink = () => {
                     <div class="col-span-12">
                         <div
                             v-html="part.text"
-                            class="prose max-w-none indent-12"
+                            class="editor"
                         ></div>
                     </div>
 
