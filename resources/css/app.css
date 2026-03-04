@@ -3,6 +3,7 @@
 @theme {
     /* zinc */
     --color-brand-bg:               oklch(14.1% 0.005 285.823);
+    --color-brand-bg-accent:        oklch(26% 0.013 285.805);
     --color-brand-border:           oklch(35% 0.006 286.033);
     --color-brand:                  oklch(35% 0.006 286.033);
     --color-brand-hover:            oklch(37% 0.013 285.805);
@@ -70,16 +71,15 @@
         font-size: 1.1rem;
     }
     .editor blockquote {
-        border-left: 0.25rem solid #ccc;
+        border-left: 1rem solid var(--color-brand-accent);
+        background-color: var(--color-brand-bg-accent);
         margin-top: 2rem;
         margin-bottom: 2rem;
         padding-top: 1rem;
         padding-bottom: 1rem;
         padding-left: 3rem;
-        quotes: "\201C""\201D""\2018""\2019";
     }
     .editor blockquote:before {
-        color: #ccc;
         content: open-quote;
         font-size: 2rem;
         line-height: 0.1em;
