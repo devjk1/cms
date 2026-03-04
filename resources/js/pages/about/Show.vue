@@ -44,7 +44,7 @@ const submitUnpublishAboutForm = () => {
                     <div class="col-span-12">
                         <div
                             v-html="part.text"
-                            class="prose max-w-none indent-12"
+                            class="editor"
                         ></div>
                     </div>
                 </template>
@@ -67,7 +67,7 @@ const submitUnpublishAboutForm = () => {
                         </div>
                         <div
                             v-html="part.text"
-                            class="prose max-w-none mt-4"
+                            class="editor mt-4"
                         ></div>
                     </div>
                 </template>
