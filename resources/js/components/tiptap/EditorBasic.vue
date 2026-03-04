@@ -41,7 +41,7 @@ const editor = useEditor({
     extensions: [Document, Paragraph, Text, Bold, Italic, Underline, Heading, ListItem, BulletList, OrderedList, Blockquote],
     editorProps: {
         attributes: {
-            class: "prose max-w-none px-2 min-h-19 rounded-sm border border-brand-outline focus:outline focus:outline-brand-outline",
+            class: "editor max-w-none px-2 min-h-19 rounded-sm border border-brand-outline focus:outline focus:outline-brand-outline",
         },
     },
 });
