@@ -152,14 +152,6 @@ const beforeSourceSection = computed(() => {
     }
 });
 const sourceSection = computed(() => {
-    if (sourceTypeId === unpublishedSourceTypeId) {
-        const sourceStatuses = props.citation.source.sourceStatuses;
-        if (sourceStatuses.length && sourceStatuses.some((status) => status.id === privateCommunicationSourceStatusId)) {
-            if (props.citation.source.name === "private communication") {
-                return "";
-            }
-        }
-    }
     return props.citation.source.name;
     // let result = "";
     // if (
@@ -254,7 +246,7 @@ const sourceStatusSection = computed(() => {
             if (sourceStatus.id === unpublishedSourceStatusId) {
                 result += " ";
                 result += "unpublished";
-            } else if (sourceStatus.id === privateCommunicationSourceStatusId) {
+            } else if (sourceStatus.id === privateCommunicationSourceStatusId && props.citation.source.name !== "private communication") {
                 result += " ";
                 result += "private communication";
             }

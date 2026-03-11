@@ -40,6 +40,7 @@ import FormButtonControl from "@/components/form/FormButtonControl.vue";
 import PageHeader from "@/components/PageHeader.vue";
 import ModalButtonEdit from "@/components/modal/ModalButtonEdit.vue";
 import ModalNavigateAway from "@/components/modal/ModalNavigateAway.vue";
+import PagePreview from "@/pages/pages/PagePreview.vue";
 
 const {
     editors,
@@ -110,6 +111,7 @@ const {
     setDeletedCitationNodes,
     setSourceFull,
     resetSourceFull,
+    setImageForPreview,
 } = useEditors(toRef(() => props.showDifferentCitationColors));
 const {
     bookSourceTypeId,
@@ -237,6 +239,10 @@ const addNewTag = (name) => {
     addTag(null, name);
     form.reset("tag");
 };
+const showingPreview = ref(false);
+const togglePreview = () => {
+    showingPreview.value = !showingPreview.value;
+};
 </script>
 
 <style>
@@ -255,13 +261,12 @@ const addNewTag = (name) => {
 
     <MainSection>
         <PageHeader>
-            Edit Page -
-            <span>
-                {{ page.data.name }}
-            </span>
+            <span v-show="!showingPreview">Edit Page - {{ page.data.name }}</span>
+            <span v-show="showingPreview">Preview</span>
         </PageHeader>
 
         <form
+            v-show="!showingPreview"
             @submit.prevent="submit"
             id="form"
         >
@@ -837,7 +842,7 @@ const addNewTag = (name) => {
                             <div class="col-span-3">
                                 <FormInputFile
                                     v-if="!editors[editor.position].images[image.position].id"
-                                    @input="editors[editor.position].images[image.position].file = $event.target.files[0]"
+                                    @input="setImageForPreview(editors[editor.position].images[image.position], $event.target.files[0])"
                                     :accept="allowedImageMimeTypes"
                                     :required="!editors[editor.position].images[image.position].id"
                                     :disabled="image.id || form.processing"
@@ -891,6 +896,13 @@ const addNewTag = (name) => {
                 </template>
             </div>
         </form>
+        <PagePreview
+            v-show="showingPreview"
+            :name="form.name"
+            :editors="editors"
+            :citations="citations"
+            :tags="tags"
+        />
 
         <!--Modal-->
         <ModalBackground
@@ -2942,7 +2954,10 @@ const addNewTag = (name) => {
     <FooterSection>
         <div class="flex items-end justify-between gap-2">
             <div>
-                <div class="grid grid-cols-5 md:grid-cols-5 lg:grid-cols-10 xl:grid-cols-20 2xl:grid-cols-25 3xl:grid-cols-30 4xl:grid-cols-35 5xl:grid-cols-40">
+                <div
+                    v-show="!showingPreview"
+                    class="grid grid-cols-5 md:grid-cols-5 lg:grid-cols-10 xl:grid-cols-20 2xl:grid-cols-25 3xl:grid-cols-30 4xl:grid-cols-35 5xl:grid-cols-40"
+                >
                     <template
                         v-for="citation in citations"
                         :key="citation.key"
@@ -2962,7 +2977,10 @@ const addNewTag = (name) => {
                     </template>
                 </div>
 
-                <div class="flex items-center gap-2 mt-8">
+                <div
+                    v-show="!showingPreview"
+                    class="flex items-center gap-2 mt-8"
+                >
                     <FooterButtonAccent
                         @click="addEditor('default')"
                         type="button"
@@ -3016,7 +3034,17 @@ const addNewTag = (name) => {
                 </div>
             </div>
 
-            <div>
+            <div class="flex items-center gap-2 mt-8">
+                <FooterButtonAccent
+                    @click="togglePreview"
+                    type="button"
+                    title="Preview"
+                    :disabled="form.processing"
+                    class="px-16"
+                >
+                    <span v-show="!showingPreview">Show Preview</span>
+                    <span v-show="showingPreview">Close Preview</span>
+                </FooterButtonAccent>
                 <FooterButtonAccent
                     type="submit"
                     form="form"
