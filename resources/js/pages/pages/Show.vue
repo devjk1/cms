@@ -16,7 +16,7 @@ import ModalImage from "@/components/modal/ModalImage.vue";
 import Modal from "@/components/modal/Modal.vue";
 import ModalExternalLink from "@/components/modal/ModalExternalLink.vue";
 
-const { partListItemStartEndStyle } = useEditors();
+const { listItemEmptyLength, partListItemStartEndStyle } = useEditors();
 const { showingModal, showingModal2, showModal, showModal2, hideModal, hideModal2 } = useModals();
 
 const { citationColor, citationDuplicateColor } = useEditors(toRef(() => props.showDifferentCitationColors));
@@ -46,7 +46,6 @@ const published_at = computed(() => {
     return props.page.data.published_at ? props.page.data.published_at : "";
 });
 // An empty list item = <p></p>
-const listItemEmptyLength = 7;
 const showingImage = ref(null);
 const showImage = (imageId) => {
     showingImage.value = imageId;
@@ -113,33 +112,22 @@ const hideNavigateToExternalLink = () => {
                 </template>
 
                 <template v-else-if="part.partType.name === 'list'">
-                    <div class="col-span-12">
-                        <div
-                            v-html="part.text"
-                            class="editor"
-                        ></div>
-                    </div>
-                    <div class="col-span-12 grid grid-cols-12 gap-4">
-                        <template v-for="list in part.partLists" :key="list.id">
-                            <template v-for="listItem in list.partListItems" :key="listItem.id">
-                                <li
-                                    v-if="listItem.text && listItem.text.length > listItemEmptyLength"
-                                    v-html="listItem.text"
-                                    :style="partListItemStartEndStyle(list.position, listItem.position, part.partLists.length)"
-                                ></li>
+                    <div class="editor col-span-12">
+                        <ul class="grid grid-cols-12 gap-4">
+                            <template v-for="list in part.partLists" :key="list.id">
+                                <template v-for="listItem in list.partListItems" :key="listItem.id">
+                                    <li
+                                        v-if="listItem.text && listItem.text.length > listItemEmptyLength"
+                                        v-html="listItem.text"
+                                        :style="partListItemStartEndStyle(list.position, listItem.position, part.partLists.length)"
+                                    ></li>
+                                </template>
                             </template>
-                        </template>
+                        </ul>
                     </div>
                 </template>
 
                 <template v-else-if="part.partType.name === 'audio'">
-                    <div class="col-span-4">
-                        <div
-                            v-html="part.text"
-                            class="editor"
-                        ></div>
-                    </div>
-
                     <div class="col-span-12 grid grid-cols-12 gap-2">
                         <template v-for="audio in part.audios" :key="audio.id">
                             <div class="col-span-12 -mb-2">
@@ -171,13 +159,6 @@ const hideNavigateToExternalLink = () => {
                 </template>
 
                 <template v-else-if="part.partType.name === 'pdf'">
-                    <div class="col-span-12">
-                        <div
-                            v-html="part.text"
-                            class="editor"
-                        ></div>
-                    </div>
-
                     <div class="col-span-12 grid grid-cols-12 gap-2">
                         <template v-for="pdf in part.pdfs" :key="pdf.id">
                             <div class="col-span-12 -mb-2">
@@ -200,13 +181,6 @@ const hideNavigateToExternalLink = () => {
                 </template>
 
                 <template v-else-if="part.partType.name === 'image'">
-                    <div class="col-span-12">
-                        <div
-                            v-html="part.text"
-                            class="editor"
-                        ></div>
-                    </div>
-
                     <div class="col-span-12 grid grid-cols-12 gap-2">
                         <template v-for="image in part.images" :key="image.id">
 <!--                            <div class="col-span-12 -mb-2">-->
