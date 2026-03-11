@@ -170,13 +170,6 @@ const form = useForm({
     tags: null,
 });
 const submit = async () => {
-    // setIsUploading();
-    // await getSignedURLs();
-    // console.log("finished signed urls");
-    // await uploadFiles();
-    // console.log("finished uploading");
-    // resetSignedURLs();
-    // resetIsUploading();
     form.transform((data) => ({
         ...data,
         editors: editors.value,

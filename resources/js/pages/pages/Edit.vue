@@ -33,7 +33,6 @@ import MainSection from "@/layouts/MainSection.vue";
 import { Head, useForm } from "@inertiajs/vue3";
 import { onBeforeMount, ref, toRef } from "vue";
 import FooterButton from "@/components/footer/FooterButton.vue";
-import LinkEdit from "@/components/link/LinkEdit.vue";
 import FormInputFile from "@/components/form/FormInputFile.vue";
 import FooterButtonAccent from "@/components/footer/FooterButtonAccent.vue";
 import FormButtonControl from "@/components/form/FormButtonControl.vue";
@@ -183,13 +182,6 @@ const form = useForm({
     tags: null,
 });
 const submit = async () => {
-    // setIsUploading();
-    // await getSignedURLs();
-    // console.log("finished signed urls");
-    // await uploadFiles();
-    // console.log("finished uploading");
-    // resetSignedURLs();
-    // resetIsUploading();
     form.transform((data) => ({
         ...data,
         editors: editors.value,
