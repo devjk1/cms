@@ -198,7 +198,7 @@ const hideNavigateToExternalLink = () => {
 <!--                                    class="size-7"-->
 <!--                                />-->
 <!--                            </div>-->
-                            <div class="col-span-12 md:col-span-6 lg:col-span-4 xl:col-span-2">
+                            <div class="col-span-12 md:col-span-6 lg:col-span-4 xl:col-span-3">
                                 <div
                                     :title="image.name"
                                     class="truncate cursor-default"
