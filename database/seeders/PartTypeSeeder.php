@@ -38,6 +38,10 @@ class PartTypeSeeder extends Seeder
                 'name' => 'contact',
                 'created_at' => now(),
             ],
+            [
+                'name' => 'figure',
+                'created_at' => now(),
+            ],
         ];
         PartType::insert($partTypes);
     }

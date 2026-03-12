@@ -49,6 +49,7 @@ class UpdatePageRequest extends FormRequest
                 PartTypes::AUDIO,
                 PartTypes::PDF,
                 PartTypes::IMAGE,
+                PartTypes::FIGURE,
             ])],
             'editors.*.partLists.*.id'              => 'nullable|exists:part_lists,id',
             'editors.*.partLists.*.position'        => 'required|numeric|min:0|max:255',

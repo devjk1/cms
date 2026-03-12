@@ -221,6 +221,42 @@ const hideNavigateToExternalLink = () => {
                         </template>
                     </div>
                 </template>
+
+                <template v-else-if="part.partType.name === 'figure'">
+                    <div class="col-span-12 grid grid-cols-12 gap-2">
+                        <template v-for="image in part.images" :key="image.key">
+                            <div class="col-span-12 justify-self-center">
+                                <div
+                                    :title="image.name"
+                                    class="truncate cursor-default"
+                                >
+                                    {{ image.name }}
+                                </div>
+                            </div>
+                            <div class="col-span-12 justify-self-center">
+                                <Image
+                                    @click="showImage(image.id)"
+                                    :alt="image.alt"
+                                    :src="image.url"
+                                    :title="image.name"
+                                    size="lg"
+                                />
+                                <ModalImage
+                                    v-show="showingModal && image.id === showingImage"
+                                    @click="hideModal"
+                                    :alt="image.alt"
+                                    :src="image.url"
+                                />
+                            </div>
+                            <div class="col-span-12 justify-self-center">
+                                <div
+                                    v-html="image.legend"
+                                    class="editor"
+                                ></div>
+                            </div>
+                        </template>
+                    </div>
+                </template>
             </template>
 
             <div class="col-span-12 mt-6 grid grid-cols-12 font-mono">

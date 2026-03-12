@@ -130,6 +130,35 @@ const user = computed(() => page.props.auth.user.data.name);
                     </template>
                 </div>
             </template>
+
+            <template v-else-if="part.type === 'figure'">
+                <div class="col-span-12 grid grid-cols-12 gap-2">
+                    <template v-for="image in part.images" :key="image.key">
+                        <div class="col-span-12 justify-self-center">
+                            <div
+                                :title="image.name"
+                                class="truncate cursor-default"
+                            >
+                                {{ image.name }}
+                            </div>
+                        </div>
+                        <div class="col-span-12 justify-self-center">
+                            <Image
+                                :alt="image.alt"
+                                :src="image.url ? image.url : image.previewUrl"
+                                :title="image.name"
+                                size="lg"
+                            />
+                        </div>
+                        <div class="col-span-12 justify-self-center">
+                            <div
+                                v-html="image.legend"
+                                class="editor"
+                            ></div>
+                        </div>
+                    </template>
+                </div>
+            </template>
         </template>
 
         <div class="col-span-12 mt-6 grid grid-cols-12 font-mono">

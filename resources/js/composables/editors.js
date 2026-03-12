@@ -314,6 +314,16 @@ export function useEditors(showDifferentCitationColors) {
                 addImage(editor.position);
             }
         }
+        if (editor.type === "figure") {
+            editor.images = [];
+            if (existingEditor) {
+                existingEditor.images.forEach((existingImage) => {
+                    addImage(editor.position, existingImage);
+                });
+            } else {
+                addImage(editor.position);
+            }
+        }
         if (editor.type === "contact") {
             editor.contact = defaultContact();
             if (existingEditor) {

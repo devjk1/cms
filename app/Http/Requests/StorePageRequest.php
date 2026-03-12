@@ -48,6 +48,7 @@ class StorePageRequest extends FormRequest
                 PartTypes::AUDIO,
                 PartTypes::PDF,
                 PartTypes::IMAGE,
+                PartTypes::FIGURE,
             ])],
             // has no effect - individual list text will initialize as not null because toggle bullet list inits w tags
             'editors.*.partLists.*.position'        => 'required|numeric|min:0|max:255',

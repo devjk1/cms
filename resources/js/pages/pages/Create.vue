@@ -838,6 +838,118 @@ const togglePreview = () => {
                                 <TableError :error="form.errors[`editors.${editor.position}.images.${image.position}.alt`]" />
                             </div>
                             <div class="col-span-3"></div>
+<!--                            <div class="col-span-9">-->
+<!--                                <TableLabel-->
+<!--                                    name="Image Legend"-->
+<!--                                    :id="`editor-image-legend-${image.key}`"-->
+<!--                                />-->
+<!--                            </div>-->
+<!--                            <div class="col-span-3"></div>-->
+<!--                            <div class="col-span-9">-->
+<!--                                <Editor-->
+<!--                                    v-model="editors[editor.position].images[image.position].legend"-->
+<!--                                    type="legend"-->
+<!--                                    :citation-position="citationPosition"-->
+<!--                                    :deleted-citation-nodes="deletedCitationNodes"-->
+<!--                                    :was-citation-deleted="wasCitationDeleted"-->
+<!--                                    :reset-delete-citation="resetDeleteCitation"-->
+<!--                                    @add-citation="addCitation"-->
+<!--                                    @delete-citation="deleteCitation"-->
+<!--                                    @set-deleted-citation-nodes="setDeletedCitationNodes"-->
+<!--                                    @increase-edited-editors-count="increaseEditedEditorsCount"-->
+<!--                                    @request-editors-to-edit-citation-nodes="requestEditorsToEditCitationNodes"-->
+<!--                                    @check-if-all-citation-nodes-were-edited="checkIfAllCitationNodesWereEdited"-->
+<!--                                    @reset-reset-delete-citation="resetResetDeleteCitation"-->
+<!--                                />-->
+<!--                            </div>-->
+<!--                            <div class="col-span-3"></div>-->
+                        </template>
+                    </template>
+                    <template v-if="editor.type === 'figure'">
+                        <div class="col-span-6"></div>
+                        <div class="col-span-6 flex items-center justify-end">
+                            <FormButtonControl
+                                @click="moveUpEditor(editor.position)"
+                                :title="`Move ${editor.type} editor ${editor.position + 1} up`"
+                                :disabled="form.processing"
+                            >
+                                <UpMark class="size-4" />
+                            </FormButtonControl>
+                            <FormButtonControl
+                                @click="moveDownEditor(editor.position)"
+                                :title="`Move ${editor.type} editor ${editor.position + 1} down`"
+                                :disabled="form.processing"
+                                class="ml-2"
+                            >
+                                <DownMark class="size-4" />
+                            </FormButtonControl>
+                            <FormButtonControl
+                                @click="deleteEditor(editor.position)"
+                                :title="`Delete ${editor.type} editor ${editor.position + 1}`"
+                                :disabled="form.processing"
+                                class="ml-6"
+                            >
+                                <XMark class="size-4" />
+                            </FormButtonControl>
+                        </div>
+
+                        <template
+                            v-for="image in editors[editor.position].images"
+                            :key="image.key"
+                        >
+                            <div class="col-span-6 flex items-center gap-x-4">
+                                <TableLabel
+                                    name="Image File Title"
+                                    :id="`editor-image-${image.key}`"
+                                />
+                                <ButtonClear
+                                    @click="resetImage(editor.position, image.position)"
+                                    :title="`Clear all Image ${image.position + 1} fields for Editor ${editor.position + 1}`"
+                                    :disabled="form.processing"
+                                />
+                            </div>
+                            <div class="col-span-3"></div>
+                            <div class="col-span-6">
+                                <InputSearch
+                                    v-model="editors[editor.position].images[image.position].name"
+                                    @set-image="setImage"
+                                    type="images"
+                                    :editor-position="editor.position"
+                                    :image-position="image.position"
+                                    :disabled="image.id || form.processing"
+                                    :id="`editor-image-${image.key}`"
+                                />
+                            </div>
+                            <div class="col-span-3">
+                                <FormInputFile
+                                    v-if="!editors[editor.position].images[image.position].id"
+                                    @input="setImageForPreview(editors[editor.position].images[image.position], $event.target.files[0])"
+                                    :accept="allowedImageMimeTypes"
+                                    :required="!editors[editor.position].images[image.position].id"
+                                    :disabled="image.id || form.processing"
+                                />
+                            </div>
+                            <div class="col-span-6">
+                                <TableError :error="form.errors[`editors.${editor.position}.images`]" />
+                                <TableError :error="form.errors[`editors.${editor.position}.images.${image.position}.id`]" />
+                                <TableError :error="form.errors[`editors.${editor.position}.images.${image.position}.name`]" />
+                            </div>
+                            <div class="col-span-3">
+                                <TableError :error="form.errors[`editors.${editor.position}.images.${image.position}.file`]" />
+                            </div>
+                            <div class="col-span-9">
+                                <FormInput
+                                    v-model="editors[editor.position].images[image.position].alt"
+                                    :id="`editor-image-alt-${image.key}`"
+                                    placeholder="Description of the image . . ."
+                                    :disabled="image.id || form.processing"
+                                />
+                            </div>
+                            <div class="col-span-3"></div>
+                            <div class="col-span-9">
+                                <TableError :error="form.errors[`editors.${editor.position}.images.${image.position}.alt`]" />
+                            </div>
+                            <div class="col-span-3"></div>
                             <div class="col-span-9">
                                 <TableLabel
                                     name="Image Legend"
@@ -2980,6 +3092,16 @@ const togglePreview = () => {
                     >
                         <PlusMark class="size-4" />
                         <span>Image Group</span>
+                    </FooterButtonAccent>
+                    <FooterButtonAccent
+                        @click="addEditor('figure')"
+                        type="button"
+                        title="Add Figure"
+                        :disabled="form.processing"
+                        class="px-4"
+                    >
+                        <PlusMark class="size-4" />
+                        <span>Figure</span>
                     </FooterButtonAccent>
                 </div>
             </div>

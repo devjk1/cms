@@ -55,6 +55,7 @@ class StorePageAction
             $audioPartType      = $partTypes->where('name', 'audio')->first();
             $pdfPartType        = $partTypes->where('name', 'pdf')->first();
             $imagePartType      = $partTypes->where('name', 'image')->first();
+            $figurePartType     = $partTypes->where('name', 'figure')->first();
 
             if (App::environment('local')) {
                 $page = $user->pages()->create([
@@ -98,6 +99,15 @@ class StorePageAction
                     $this->storeImageAction->execute(
                         $page,
                         $imagePartType->id,
+                        $partData['position'],
+                        $partData['text'],
+                        $partData['images'],
+                    );
+                }
+                else if ($partData['type'] === 'figure') {
+                    $this->storeImageAction->execute(
+                        $page,
+                        $figurePartType->id,
                         $partData['position'],
                         $partData['text'],
                         $partData['images'],
