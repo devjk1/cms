@@ -160,6 +160,8 @@ export function useEditors(showDifferentCitationColors) {
             file: null,
             alt: "",
             legend: "",
+            url: "",
+            previewUrl: "",
             // path: null,
             // content_type: null,
             // content_size: null,
@@ -272,16 +274,6 @@ export function useEditors(showDifferentCitationColors) {
                 addPartList(editor.position);
             }
         }
-        // if (editor.type === "list") {
-        //     editor.children = [];
-        //     if (existingEditor) {
-        //         existingEditor.partChildren.forEach((existingList) => {
-        //             addListChild(editor.position, existingList);
-        //         });
-        //     } else {
-        //         addListChild(editor.position);
-        //     }
-        // }
         if (editor.type === "audio") {
             editor.audios = [];
             if (existingEditor) {
@@ -303,6 +295,16 @@ export function useEditors(showDifferentCitationColors) {
             }
         }
         if (editor.type === "image") {
+            editor.images = [];
+            if (existingEditor) {
+                existingEditor.images.forEach((existingImage) => {
+                    addImage(editor.position, existingImage);
+                });
+            } else {
+                addImage(editor.position);
+            }
+        }
+        if (editor.type === "figure") {
             editor.images = [];
             if (existingEditor) {
                 existingEditor.images.forEach((existingImage) => {
@@ -352,6 +354,7 @@ export function useEditors(showDifferentCitationColors) {
             editors.value[editorPosition].partLists[partListPosition].partListItems[partListItemsLength].position = partListItemsLength;
         }
     };
+    const listItemEmptyLength = 7;
     const partListColSpanWidth = (partListsLength) => {
         if (partListsLength < 4) return "col-span-4";
         if (partListsLength === 4) return "col-span-3";
@@ -444,6 +447,7 @@ export function useEditors(showDifferentCitationColors) {
             editors.value[editorPosition].images[image.position].alt = image.alt;
             editors.value[editorPosition].images[image.position].legend = image.legend;
             editors.value[editorPosition].images[image.position].position = image.position;
+            editors.value[editorPosition].images[image.position].url = image.url;
         } else {
             const imagesLength = editors.value[editorPosition].images.length;
             editors.value[editorPosition].images[imagesLength] = defaultImage();
@@ -1089,6 +1093,14 @@ export function useEditors(showDifferentCitationColors) {
     const resetDeletedCitationNodes = () => {
         deletedCitationNodes.value = [];
     };
+    const setImageForPreview = (image, file) => {
+        image.file = file;
+        const reader = new FileReader();
+        reader.readAsDataURL(file);
+        reader.addEventListener("load", () => {
+            image.previewUrl = reader.result;
+        });
+    };
 
     return {
         editors,
@@ -1099,6 +1111,7 @@ export function useEditors(showDifferentCitationColors) {
         wasCitationDeleted,
         resetDeleteCitation,
         deletedCitationNodes,
+        listItemEmptyLength,
         initEditors,
         initCitations,
         defaultAuthor,
@@ -1166,5 +1179,6 @@ export function useEditors(showDifferentCitationColors) {
         resetDeletedCitationNodes,
         setSourceFull,
         resetSourceFull,
+        setImageForPreview,
     };
 }

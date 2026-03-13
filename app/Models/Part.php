@@ -68,4 +68,9 @@ class Part extends Model
     {
         return $this->hasOne(Contact::class);
     }
+
+    public function partStyles(): BelongsToMany
+    {
+        return $this->belongsToMany(PartStyle::class);
+    }
 }

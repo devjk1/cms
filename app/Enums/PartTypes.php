@@ -10,4 +10,5 @@ enum PartTypes: string
     case PDF        = 'pdf';
     case IMAGE      = 'image';
     case CONTACT    = 'contact';
+    case FIGURE     = 'figure';
 }

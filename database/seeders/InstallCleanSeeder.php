@@ -18,6 +18,7 @@ class InstallCleanSeeder extends Seeder
             PartTypeSeeder::class,
             SourceTypeSeeder::class,
             SourceStatusSeeder::class,
+            PartStyleSeeder::class,
         ]);
     }
 }

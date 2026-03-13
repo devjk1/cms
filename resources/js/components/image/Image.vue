@@ -1,4 +1,6 @@
 <script setup>
+import {computed} from "vue";
+
 const props = defineProps({
     src: {
         type: String,
@@ -12,6 +14,13 @@ const props = defineProps({
         type: String,
         required: true,
     },
+    size: {
+        type: String,
+        required: false,
+    },
+});
+const classes = computed(() => {
+    return props.size === "lg" ? "w-120 h-80" : "w-60 h-40";
 });
 </script>
 
@@ -24,7 +33,8 @@ const props = defineProps({
         <img
             :src="src"
             :alt="alt"
-            class="h-32 w-48"
+            class="object-cover rounded"
+            :class="classes"
         />
     </button>
 </template>

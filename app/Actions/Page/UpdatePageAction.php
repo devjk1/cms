@@ -78,6 +78,7 @@ class UpdatePageAction
             $audioPartType      = $partTypes->where('name', 'audio')->first();
             $pdfPartType        = $partTypes->where('name', 'pdf')->first();
             $imagePartType      = $partTypes->where('name', 'image')->first();
+            $figurePartType     = $partTypes->where('name', 'figure')->first();
 
             // delete existing part if ID does not exist in request data
             $requestPartIds = Arr::keyBy($pageEditors, 'id');
@@ -89,6 +90,7 @@ class UpdatePageAction
                         'audio'     => $this->deleteAudioPartAction->execute($existingPart),
                         'pdf'       => $this->deletePdfPartAction->execute($existingPart),
                         'image'     => $this->deleteImagePartAction->execute($existingPart),
+                        'figure'    => $this->deleteImagePartAction->execute($existingPart),
                     };
                 }
             }
@@ -154,6 +156,21 @@ class UpdatePageAction
                     $this->storeImageAction->execute(
                         $page,
                         $imagePartType->id,
+                        $partData['position'],
+                        $partData['text'],
+                        $partData['images'],
+                    );
+                } else if ($partData['type'] === 'figure' && ! is_null($partData['id'])) {
+                    $this->updateExistingImagePartAction->execute(
+                        $partData['id'],
+                        $partData['position'],
+                        $partData['text'],
+                        $partData['images'],
+                    );
+                } else if ($partData['type'] === 'figure' && is_null($partData['id'])) {
+                    $this->storeImageAction->execute(
+                        $page,
+                        $figurePartType->id,
                         $partData['position'],
                         $partData['text'],
                         $partData['images'],

@@ -2,7 +2,7 @@
 const props = defineProps({
     path: {
         type: String,
-        required: true,
+        required: false,
     },
 });
 </script>
@@ -13,8 +13,10 @@ const props = defineProps({
                preload="none"
                controls
         >
-            <source :src="path"
-                    type="audio/mpeg"
+            <source
+                v-if="path"
+                :src="path"
+                type="audio/mpeg"
             >
         </audio>
     </div>
