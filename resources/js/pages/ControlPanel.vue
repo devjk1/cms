@@ -3,6 +3,8 @@ import { Head, Link, useForm } from "@inertiajs/vue3";
 import MainSection from "@/layouts/MainSection.vue";
 import TableError from "@/components/table/TableError.vue";
 import PageHeader from "@/components/PageHeader.vue";
+import FooterButtonAccent from "@/components/footer/FooterButtonAccent.vue";
+import LinkAccent from "@/components/link/LinkAccent.vue";
 
 const form = useForm({
     csv: null,
@@ -24,43 +26,47 @@ const submit = () => {
 
         <div class="grid grid-cols-12 gap-4">
             <div class="col-span-12">
-                <Link
+                <LinkAccent
                     :href="route('audios.index')"
+                    class="inline"
                 >
                     Manage Audios
-                </Link>
+                </LinkAccent>
             </div>
             <div class="col-span-12">
-                <Link
+                <LinkAccent
                     :href="route('images.index')"
+                    class="inline"
                 >
                     Manage Images
-                </Link>
+                </LinkAccent>
             </div>
             <div class="col-span-12">
-                <Link
+                <LinkAccent
                     :href="route('pdfs.index')"
+                    class="inline"
                 >
                     Manage PDFs
-                </Link>
+                </LinkAccent>
             </div>
             <div class="col-span-12">
-                <Link
+                <LinkAccent
                     :href="route('contacts.index')"
+                    class="inline"
                 >
                     Manage Contacts
-                </Link>
+                </LinkAccent>
             </div>
             <div class="col-span-12">
-                <a
+                <LinkAccent
                     :href="route('db.export')"
-                    class="cursor-pointer whitespace-nowrap hover:bg-form-btn-hover"
+                    class="inline"
                 >
                     Export Database
-                </a>
+                </LinkAccent>
             </div>
 
-            <div class="col-span-2">
+            <div class="col-span-12">
                 <form
                     @submit.prevent="submit"
                     id="form"
@@ -75,15 +81,16 @@ const submit = () => {
                     />
                 </form>
             </div>
-            <div class="col-span-10">
-                <button
+            <div class="col-span-12">
+                <FooterButtonAccent
                     type="submit"
                     form="form"
+                    title="Upload Database"
                     :disabled="form.processing"
-                    class="cursor-pointer px-4 py-2 whitespace-nowrap hover:bg-form-btn-hover"
+                    class="px-16"
                 >
                     Upload Database
-                </button>
+                </FooterButtonAccent>
             </div>
             <div class="col-span-12">
                 <TableError :error="form.errors.csv" />
