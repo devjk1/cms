@@ -147,8 +147,17 @@ class ImportDatabaseAction
                 'updated_at'    => $this->convertTimestamp($row[4]),
             ];
         }
-        // part_lists
+        // part_styles
         else if ($currentTableIndex === 7) {
+            $this->data[] = [
+                'id'            => $this->convertInt($row[0]),
+                'name'          => $this->convertString($row[1]),
+                'created_at'    => $this->convertTimestamp($row[2]),
+                'updated_at'    => $this->convertTimestamp($row[3]),
+            ];
+        }
+        // part_lists
+        else if ($currentTableIndex === 8) {
             $this->data[] = [
                 'id'            => $this->convertInt($row[0]),
                 'part_id'       => $this->convertInt($row[1]),
@@ -158,7 +167,7 @@ class ImportDatabaseAction
             ];
         }
         // part_list_items
-        else if ($currentTableIndex === 8) {
+        else if ($currentTableIndex === 9) {
             $this->data[] = [
                 'id'            => $this->convertInt($row[0]),
                 'part_list_id'  => $this->convertInt($row[1]),
@@ -169,7 +178,7 @@ class ImportDatabaseAction
             ];
         }
         // contacts
-        else if ($currentTableIndex === 9) {
+        else if ($currentTableIndex === 10) {
             $this->data[] = [
                 'id'            => $this->convertInt($row[0]),
                 'part_id'       => $this->convertInt($row[1]),
@@ -182,8 +191,18 @@ class ImportDatabaseAction
                 'updated_at'    => $this->convertTimestamp($row[8]),
             ];
         }
+        // part_part_style
+        else if ($currentTableIndex === 11) {
+            $this->data[] = [
+                'id'            => $this->convertInt($row[0]),
+                'part_id'       => $this->convertInt($row[1]),
+                'part_style_id' => $this->convertInt($row[2]),
+                'created_at'    => $this->convertTimestamp($row[3]),
+                'updated_at'    => $this->convertTimestamp($row[4]),
+            ];
+        }
         // audio
-        else if ($currentTableIndex === 10) {
+        else if ($currentTableIndex === 12) {
             $this->data[] = [
                 'id'            => $this->convertInt($row[0]),
                 'name'          => $this->convertString($row[1]),
@@ -194,7 +213,7 @@ class ImportDatabaseAction
             ];
         }
         // pdfs
-        else if ($currentTableIndex === 11) {
+        else if ($currentTableIndex === 13) {
             $this->data[] = [
                 'id'            => $this->convertInt($row[0]),
                 'name'          => $this->convertString($row[1]),
@@ -205,7 +224,7 @@ class ImportDatabaseAction
             ];
         }
         // images
-        else if ($currentTableIndex === 12) {
+        else if ($currentTableIndex === 14) {
             $this->data[] = [
                 'id'            => $this->convertInt($row[0]),
                 'name'          => $this->convertString($row[1]),
@@ -217,7 +236,7 @@ class ImportDatabaseAction
             ];
         }
         // audio_part
-        else if ($currentTableIndex === 13) {
+        else if ($currentTableIndex === 15) {
             $this->data[] = [
                 'id'            => $this->convertInt($row[0]),
                 'part_id'       => $this->convertInt($row[1]),
@@ -228,7 +247,7 @@ class ImportDatabaseAction
             ];
         }
         // part_pdf
-        else if ($currentTableIndex === 14) {
+        else if ($currentTableIndex === 16) {
             $this->data[] = [
                 'id'            => $this->convertInt($row[0]),
                 'part_id'       => $this->convertInt($row[1]),
@@ -239,7 +258,7 @@ class ImportDatabaseAction
             ];
         }
         // image_part
-        else if ($currentTableIndex === 15) {
+        else if ($currentTableIndex === 17) {
             $this->data[] = [
                 'id'            => $this->convertInt($row[0]),
                 'part_id'       => $this->convertInt($row[1]),
@@ -251,26 +270,6 @@ class ImportDatabaseAction
             ];
         }
         // source_types
-        else if ($currentTableIndex === 16) {
-            $this->data[] = [
-                'id'            => $this->convertInt($row[0]),
-                'name'          => $this->convertString($row[1]),
-                'created_at'    => $this->convertTimestamp($row[2]),
-                'updated_at'    => $this->convertTimestamp($row[3]),
-            ];
-        }
-        // authors
-        else if ($currentTableIndex === 17) {
-            $this->data[] = [
-                'id'            => $this->convertInt($row[0]),
-                'last_name'     => $this->convertString($row[1]),
-                'first_name'    => $this->convertString($row[2]),
-                'middle_name'   => $this->convertString($row[3]),
-                'created_at'    => $this->convertTimestamp($row[4]),
-                'updated_at'    => $this->convertTimestamp($row[5]),
-            ];
-        }
-        // publishers
         else if ($currentTableIndex === 18) {
             $this->data[] = [
                 'id'            => $this->convertInt($row[0]),
@@ -279,7 +278,7 @@ class ImportDatabaseAction
                 'updated_at'    => $this->convertTimestamp($row[3]),
             ];
         }
-        // editors
+        // authors
         else if ($currentTableIndex === 19) {
             $this->data[] = [
                 'id'            => $this->convertInt($row[0]),
@@ -290,7 +289,7 @@ class ImportDatabaseAction
                 'updated_at'    => $this->convertTimestamp($row[5]),
             ];
         }
-        // cities
+        // publishers
         else if ($currentTableIndex === 20) {
             $this->data[] = [
                 'id'            => $this->convertInt($row[0]),
@@ -299,16 +298,18 @@ class ImportDatabaseAction
                 'updated_at'    => $this->convertTimestamp($row[3]),
             ];
         }
-        // states
+        // editors
         else if ($currentTableIndex === 21) {
             $this->data[] = [
                 'id'            => $this->convertInt($row[0]),
-                'name'          => $this->convertString($row[1]),
-                'created_at'    => $this->convertTimestamp($row[2]),
-                'updated_at'    => $this->convertTimestamp($row[3]),
+                'last_name'     => $this->convertString($row[1]),
+                'first_name'    => $this->convertString($row[2]),
+                'middle_name'   => $this->convertString($row[3]),
+                'created_at'    => $this->convertTimestamp($row[4]),
+                'updated_at'    => $this->convertTimestamp($row[5]),
             ];
         }
-        // countries
+        // cities
         else if ($currentTableIndex === 22) {
             $this->data[] = [
                 'id'            => $this->convertInt($row[0]),
@@ -317,8 +318,26 @@ class ImportDatabaseAction
                 'updated_at'    => $this->convertTimestamp($row[3]),
             ];
         }
-        // locations
+        // states
         else if ($currentTableIndex === 23) {
+            $this->data[] = [
+                'id'            => $this->convertInt($row[0]),
+                'name'          => $this->convertString($row[1]),
+                'created_at'    => $this->convertTimestamp($row[2]),
+                'updated_at'    => $this->convertTimestamp($row[3]),
+            ];
+        }
+        // countries
+        else if ($currentTableIndex === 24) {
+            $this->data[] = [
+                'id'            => $this->convertInt($row[0]),
+                'name'          => $this->convertString($row[1]),
+                'created_at'    => $this->convertTimestamp($row[2]),
+                'updated_at'    => $this->convertTimestamp($row[3]),
+            ];
+        }
+        // locations
+        else if ($currentTableIndex === 25) {
             $this->data[] = [
                 'id'            => $this->convertInt($row[0]),
                 'country_id'    => $this->convertInt($row[1]),
@@ -329,7 +348,7 @@ class ImportDatabaseAction
             ];
         }
         // conferences
-        else if ($currentTableIndex === 24) {
+        else if ($currentTableIndex === 26) {
             $this->data[] = [
                 'id'            => $this->convertInt($row[0]),
                 'name'          => $this->convertString($row[1]),
@@ -340,7 +359,7 @@ class ImportDatabaseAction
             ];
         }
         // journals
-        else if ($currentTableIndex === 25) {
+        else if ($currentTableIndex === 27) {
             $this->data[] = [
                 'id'            => $this->convertInt($row[0]),
                 'name'          => $this->convertString($row[1]),
@@ -351,7 +370,7 @@ class ImportDatabaseAction
             ];
         }
         // source_statuses
-        else if ($currentTableIndex === 26) {
+        else if ($currentTableIndex === 28) {
             $this->data[] = [
                 'id'            => $this->convertInt($row[0]),
                 'name'          => $this->convertString($row[1]),
@@ -360,7 +379,7 @@ class ImportDatabaseAction
             ];
         }
         // sources
-        else if ($currentTableIndex === 27) {
+        else if ($currentTableIndex === 29) {
             $this->data[] = [
                 'id'                => $this->convertInt($row[0]),
                 'user_id'           => $this->convertInt($row[1]),
@@ -390,7 +409,7 @@ class ImportDatabaseAction
             ];
         }
         // author_source
-        else if ($currentTableIndex === 28) {
+        else if ($currentTableIndex === 30) {
             $this->data[] = [
                 'id'            => $this->convertInt($row[0]),
                 'source_id'     => $this->convertInt($row[1]),
@@ -401,7 +420,7 @@ class ImportDatabaseAction
             ];
         }
         // editor_source
-        else if ($currentTableIndex === 29) {
+        else if ($currentTableIndex === 31) {
             $this->data[] = [
                 'id'            => $this->convertInt($row[0]),
                 'source_id'     => $this->convertInt($row[1]),
@@ -412,7 +431,7 @@ class ImportDatabaseAction
             ];
         }
         // source_source_status
-        else if ($currentTableIndex === 30) {
+        else if ($currentTableIndex === 32) {
             $this->data[] = [
                 'id'                => $this->convertInt($row[0]),
                 'source_id'         => $this->convertInt($row[1]),
@@ -422,7 +441,7 @@ class ImportDatabaseAction
             ];
         }
         // citations
-        else if ($currentTableIndex === 31) {
+        else if ($currentTableIndex === 33) {
             $this->data[] = [
                 'id'                => $this->convertInt($row[0]),
                 'page_id'           => $this->convertInt($row[1]),
