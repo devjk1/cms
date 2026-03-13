@@ -274,16 +274,6 @@ export function useEditors(showDifferentCitationColors) {
                 addPartList(editor.position);
             }
         }
-        // if (editor.type === "list") {
-        //     editor.children = [];
-        //     if (existingEditor) {
-        //         existingEditor.partChildren.forEach((existingList) => {
-        //             addListChild(editor.position, existingList);
-        //         });
-        //     } else {
-        //         addListChild(editor.position);
-        //     }
-        // }
         if (editor.type === "audio") {
             editor.audios = [];
             if (existingEditor) {
