@@ -40,6 +40,9 @@ import PageHeader from "@/components/PageHeader.vue";
 import ModalButtonEdit from "@/components/modal/ModalButtonEdit.vue";
 import ModalNavigateAway from "@/components/modal/ModalNavigateAway.vue";
 import PagePreview from "@/pages/pages/PagePreview.vue";
+import FormButtonAccent from "@/components/form/FormButtonAccent.vue";
+import ModalAddNewEditor from "@/components/modal/ModalAddNewEditor.vue";
+import ButtonModalAddNewEditor from "@/components/modal/ButtonModalAddNewEditor.vue";
 
 const {
     editors,
@@ -53,6 +56,7 @@ const {
     initEditors,
     initCitations,
     addEditor,
+    addEditorAtPosition,
     addPartList,
     addPartListItem,
     partListColSpanWidth,
@@ -139,7 +143,7 @@ const { setJournal, resetJournal } = useJournals();
 const { setPublisher, resetPublisher } = usePublishers();
 const { setLocation, resetLocation, setState, setCountry } = useLocations();
 const { sourceToString } = useSources();
-const { showingModal, showingModal2, showingModal3, showModal, showModal2, showModal3, hideModal, hideModal2, hideModal3 } = useModals();
+const { showingModal, showingModal2, showingModal3, showingModal4, showModal, showModal2, showModal3, showModal4, hideModal, hideModal2, hideModal3, hideModal4 } = useModals();
 const { tags, addTag, removeTag, initTags } = useTags();
 
 const props = defineProps({
@@ -210,6 +214,26 @@ const showCitationTooltip = (type) => {
 const hideCitationTooltip = () => {
     citationPartType.value = "";
     hideModal2();
+};
+const currentEditorPosition = ref(0);
+const setCurrentEditorPosition = (position) => {
+    currentEditorPosition.value = position;
+};
+const resetCurrentEditorPosition = () => {
+    currentEditorPosition.value = 0;
+}
+const showAddEditorModal = (editorPosition) => {
+    setCurrentEditorPosition(editorPosition);
+    showModal4();
+};
+const hideAddEditorModal = () => {
+    resetCurrentEditorPosition();
+    hideModal4();
+};
+const addNewEditor = (editorType, currentEditorPosition) => {
+    addEditorAtPosition(editorType, currentEditorPosition);
+    resetCurrentEditorPosition();
+    hideModal4();
 };
 const navigateAwayHref = ref("");
 const navigateAwayName = ref("");
@@ -343,10 +367,18 @@ const togglePreview = () => {
                     <!--                    DEFAULT-->
                     <template v-if="editor.type === 'default'">
                         <div class="col-span-12 flex items-center justify-end">
+                            <FormButtonAccent
+                                @click="showAddEditorModal(editor.position)"
+                                class="px-2"
+                            >
+                                <PlusMark class="size-4" />
+                                <span>Editor</span>
+                            </FormButtonAccent>
                             <FormButtonControl
                                 @click="moveUpEditor(editor.position)"
                                 :title="`Move ${editor.type} editor ${editor.position + 1} up`"
                                 :disabled="form.processing"
+                                class="ml-6"
                             >
                                 <UpMark class="size-4" />
                             </FormButtonControl>
@@ -398,10 +430,18 @@ const togglePreview = () => {
                             </FormButton>
                         </div>
                         <div class="col-span-6 flex items-center justify-end">
+                            <FormButtonAccent
+                                @click="showAddEditorModal(editor.position)"
+                                class="px-2"
+                            >
+                                <PlusMark class="size-4" />
+                                <span>Editor</span>
+                            </FormButtonAccent>
                             <FormButtonControl
                                 @click="moveUpEditor(editor.position)"
                                 :title="`Move ${editor.type} editor ${editor.position + 1} up`"
                                 :disabled="form.processing"
+                                class="ml-6"
                             >
                                 <UpMark class="size-4" />
                             </FormButtonControl>
@@ -535,10 +575,18 @@ const togglePreview = () => {
                             </FormButton>
                         </div>
                         <div class="col-span-6 flex items-center justify-end">
+                            <FormButtonAccent
+                                @click="showAddEditorModal(editor.position)"
+                                class="px-2"
+                            >
+                                <PlusMark class="size-4" />
+                                <span>Editor</span>
+                            </FormButtonAccent>
                             <FormButtonControl
                                 @click="moveUpEditor(editor.position)"
                                 :title="`Move ${editor.type} editor ${editor.position + 1} up`"
                                 :disabled="form.processing"
+                                class="ml-6"
                             >
                                 <UpMark class="size-4" />
                             </FormButtonControl>
@@ -645,10 +693,18 @@ const togglePreview = () => {
                             </FormButton>
                         </div>
                         <div class="col-span-6 flex items-center justify-end">
+                            <FormButtonAccent
+                                @click="showAddEditorModal(editor.position)"
+                                class="px-2"
+                            >
+                                <PlusMark class="size-4" />
+                                <span>Editor</span>
+                            </FormButtonAccent>
                             <FormButtonControl
                                 @click="moveUpEditor(editor.position)"
                                 :title="`Move ${editor.type} editor ${editor.position + 1} up`"
                                 :disabled="form.processing"
+                                class="ml-6"
                             >
                                 <UpMark class="size-4" />
                             </FormButtonControl>
@@ -753,10 +809,18 @@ const togglePreview = () => {
                             </FormButton>
                         </div>
                         <div class="col-span-6 flex items-center justify-end">
+                            <FormButtonAccent
+                                @click="showAddEditorModal(editor.position)"
+                                class="px-2"
+                            >
+                                <PlusMark class="size-4" />
+                                <span>Editor</span>
+                            </FormButtonAccent>
                             <FormButtonControl
                                 @click="moveUpEditor(editor.position)"
                                 :title="`Move ${editor.type} editor ${editor.position + 1} up`"
                                 :disabled="form.processing"
+                                class="ml-6"
                             >
                                 <UpMark class="size-4" />
                             </FormButtonControl>
@@ -888,10 +952,18 @@ const togglePreview = () => {
                     <template v-if="editor.type === 'figure'">
                         <div class="col-span-6"></div>
                         <div class="col-span-6 flex items-center justify-end">
+                            <FormButtonAccent
+                                @click="showAddEditorModal(editor.position)"
+                                class="px-2"
+                            >
+                                <PlusMark class="size-4" />
+                                <span>Editor</span>
+                            </FormButtonAccent>
                             <FormButtonControl
                                 @click="moveUpEditor(editor.position)"
                                 :title="`Move ${editor.type} editor ${editor.position + 1} up`"
                                 :disabled="form.processing"
+                                class="ml-6"
                             >
                                 <UpMark class="size-4" />
                             </FormButtonControl>
@@ -1023,6 +1095,10 @@ const togglePreview = () => {
             @click="hideNavigateAwayModal"
             :level="2"
         />
+        <ModalBackground
+            v-show="showingModal4"
+            @click="hideAddEditorModal"
+        />
         <Modal
             v-show="showingModal2"
             :level="2"
@@ -1038,6 +1114,52 @@ const togglePreview = () => {
                 :name="navigateAwayName"
                 @cancel="hideNavigateAwayModal"
             />
+        </Modal>
+        <Modal
+            v-show="showingModal4"
+            :level="2"
+        >
+            <ModalAddNewEditor>
+                <ButtonModalAddNewEditor
+                    @click="addNewEditor('default', currentEditorPosition)"
+                    title="Add Default editor"
+                >
+                    <div>Editor</div>
+                </ButtonModalAddNewEditor>
+                <ButtonModalAddNewEditor
+                    @click="addNewEditor('list', currentEditorPosition)"
+                    title="Add List editor"
+                >
+                    <div>List</div>
+                </ButtonModalAddNewEditor>
+                <ButtonModalAddNewEditor
+                    @click="addNewEditor('audio', currentEditorPosition)"
+                    title="Add Audio group editor"
+                >
+                    <div>Audio</div>
+                    <div>Group</div>
+                </ButtonModalAddNewEditor>
+                <ButtonModalAddNewEditor
+                    @click="addNewEditor('pdf', currentEditorPosition)"
+                    title="Add PDF group editor"
+                >
+                    <div>PDF</div>
+                    <div>Group</div>
+                </ButtonModalAddNewEditor>
+                <ButtonModalAddNewEditor
+                    @click="addNewEditor('image', currentEditorPosition)"
+                    title="Add Image group editor"
+                >
+                    <div>Image</div>
+                    <div>Group</div>
+                </ButtonModalAddNewEditor>
+                <ButtonModalAddNewEditor
+                    @click="addNewEditor('figure', currentEditorPosition)"
+                    title="Add Figure editor"
+                >
+                    <div>Figure</div>
+                </ButtonModalAddNewEditor>
+            </ModalAddNewEditor>
         </Modal>
         <!--Citation Form Modal-->
         <template
@@ -3056,97 +3178,30 @@ const togglePreview = () => {
     </MainSection>
 
     <FooterSection>
-        <div class="flex items-end justify-between gap-2">
-            <div>
-                <div
-                    v-show="!showingPreview"
-                    class="grid grid-cols-5 md:grid-cols-5 lg:grid-cols-10 xl:grid-cols-20 2xl:grid-cols-25 3xl:grid-cols-30 4xl:grid-cols-35 5xl:grid-cols-40"
+        <div class="flex justify-between items-end gap-2">
+            <div
+                v-show="!showingPreview && citations.length"
+                class="grid grid-cols-5 md:grid-cols-5 lg:grid-cols-10 xl:grid-cols-20 2xl:grid-cols-25 3xl:grid-cols-30 4xl:grid-cols-35 5xl:grid-cols-40"
+            >
+                <template
+                    v-for="citation in citations"
+                    :key="citation.key"
                 >
-                    <template
-                        v-for="citation in citations"
-                        :key="citation.key"
-                    >
-                        <FooterButton
-                            @click="showOneCitation(citation.position)"
-                            :title="`Show Citation ${citation.position + 1}`"
-                            type="button"
-                            class="relative"
-                        >
-                            <ExclamationMark
-                                v-show="Object.keys(form.errors).some((key) => key.includes(`citations.${citation.position}.`))"
-                                class="absolute top-0 left-0 size-4 text-red-400"
-                            />
-                            [{{ citation.position + 1 }}]
-                        </FooterButton>
-                    </template>
-                </div>
-
-                <div
-                    v-show="!showingPreview"
-                    class="flex items-center gap-2 mt-8"
-                >
-                    <FooterButtonAccent
-                        @click="addEditor('default')"
+                    <FooterButton
+                        @click="showOneCitation(citation.position)"
+                        :title="`Show Citation ${citation.position + 1}`"
                         type="button"
-                        title="Add Default Editor"
-                        :disabled="form.processing"
-                        class="px-4"
+                        class="relative"
                     >
-                        <PlusMark class="size-4" />
-                        <span>Editor</span>
-                    </FooterButtonAccent>
-                    <FooterButtonAccent
-                        @click="addEditor('list')"
-                        type="button"
-                        title="Add List Editor"
-                        :disabled="form.processing"
-                        class="px-4"
-                    >
-                        <PlusMark class="size-4" />
-                        <span>List</span>
-                    </FooterButtonAccent>
-                    <FooterButtonAccent
-                        @click="addEditor('audio')"
-                        type="button"
-                        title="Add Audio Group"
-                        :disabled="form.processing"
-                        class="px-4"
-                    >
-                        <PlusMark class="size-4" />
-                        <span>Audio Group</span>
-                    </FooterButtonAccent>
-                    <FooterButtonAccent
-                        @click="addEditor('pdf')"
-                        type="button"
-                        title="Add PDF Group"
-                        :disabled="form.processing"
-                        class="px-4"
-                    >
-                        <PlusMark class="size-4" />
-                        <span>PDF Group</span>
-                    </FooterButtonAccent>
-                    <FooterButtonAccent
-                        @click="addEditor('image')"
-                        type="button"
-                        title="Add Image Group"
-                        :disabled="form.processing"
-                        class="px-4"
-                    >
-                        <PlusMark class="size-4" />
-                        <span>Image Group</span>
-                    </FooterButtonAccent>
-                    <FooterButtonAccent
-                        @click="addEditor('figure')"
-                        type="button"
-                        title="Add Figure"
-                        :disabled="form.processing"
-                        class="px-4"
-                    >
-                        <PlusMark class="size-4" />
-                        <span>Figure</span>
-                    </FooterButtonAccent>
-                </div>
+                        <ExclamationMark
+                            v-show="Object.keys(form.errors).some((key) => key.includes(`citations.${citation.position}.`))"
+                            class="absolute top-0 left-0 size-4 text-red-400"
+                        />
+                        [{{ citation.position + 1 }}]
+                    </FooterButton>
+                </template>
             </div>
+            <div v-show="showingPreview || !citations.length"></div>
 
             <div class="flex items-center gap-2 mt-8">
                 <FooterButtonAccent

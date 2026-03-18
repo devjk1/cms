@@ -4,6 +4,7 @@ export function useModals() {
     const showingModal = ref(false);
     const showingModal2 = ref(false);
     const showingModal3 = ref(false);
+    const showingModal4 = ref(false);
     const showModal = () => {
         showingModal.value = true;
     };
@@ -12,6 +13,9 @@ export function useModals() {
     };
     const showModal3 = () => {
         showingModal3.value = true;
+    };
+    const showModal4 = () => {
+        showingModal4.value = true;
     };
     const hideModal = () => {
         showingModal.value = false;
@@ -22,15 +26,21 @@ export function useModals() {
     const hideModal3 = () => {
         showingModal3.value = false;
     };
+    const hideModal4 = () => {
+        showingModal4.value = false;
+    };
     return {
         showingModal,
         showingModal2,
         showingModal3,
+        showingModal4,
         showModal,
         showModal2,
         showModal3,
+        showModal4,
         hideModal,
         hideModal2,
         hideModal3,
+        hideModal4,
     };
 }
