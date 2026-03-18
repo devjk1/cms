@@ -324,6 +324,35 @@ export function useEditors(showDifferentCitationColors) {
             }
         }
     };
+    const addEditorAtPosition = (editorType, currentEditorPosition) => {
+        const newEditorPosition = currentEditorPosition + 1;
+        editors.value.forEach((editor) => {
+            if (editor.position > currentEditorPosition) editor.position++;
+        });
+        editors.value.splice(newEditorPosition, 0, defaultEditor());
+        editors.value[newEditorPosition].type = editorType;
+        editors.value[newEditorPosition].position = newEditorPosition;
+        if (editorType === "list") {
+            editors.value[newEditorPosition].partLists = [];
+            addPartList(newEditorPosition);
+        }
+        if (editorType === "audio") {
+            editors.value[newEditorPosition].audios = [];
+            addAudio(newEditorPosition);
+        }
+        if (editorType === "pdf") {
+            editors.value[newEditorPosition].pdfs = [];
+            addPdf(newEditorPosition);
+        }
+        if (editorType === "image") {
+            editors.value[newEditorPosition].images = [];
+            addImage(newEditorPosition);
+        }
+        if (editorType === "figure") {
+            editors.value[newEditorPosition].images = [];
+            addImage(newEditorPosition);
+        }
+    };
     const addPartList = (editorPosition, existingPartList = null) => {
         const partListsLength = editors.value[editorPosition].partLists.length;
         if (partListsLength >= 12) return;
@@ -1117,6 +1146,7 @@ export function useEditors(showDifferentCitationColors) {
         defaultAuthor,
         defaultBookEditor,
         addEditor,
+        addEditorAtPosition,
         addPartList,
         addPartListItem,
         partListColSpanWidth,
