@@ -19,7 +19,6 @@ class DatabaseSeeder extends Seeder
             PartTypeSeeder::class,
             SourceTypeSeeder::class,
             SourceStatusSeeder::class,
-            PartStyleSeeder::class,
 
             StateSeeder::class,
             CountrySeeder::class,
