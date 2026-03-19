@@ -15,6 +15,7 @@ class Part extends Model
     protected $fillable = [
         'part_type_id',
         'position',
+        'style',
         'text',
     ];
 
@@ -67,10 +68,5 @@ class Part extends Model
     public function contact(): HasOne
     {
         return $this->hasOne(Contact::class);
-    }
-
-    public function partStyles(): BelongsToMany
-    {
-        return $this->belongsToMany(PartStyle::class);
     }
 }

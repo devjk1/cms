@@ -25,7 +25,6 @@ class PartResource extends JsonResource
             'pdfs'          => PdfResource::collection($this->whenLoaded('pdfs')),
             'images'        => ImageResource::collection($this->whenLoaded('images')),
             'contact'       => ContactResource::make($this->whenLoaded('contact')),
-            'partStyles'    => PartStyleResource::collection($this->whenLoaded('partStyles')),
         ];
     }
 }

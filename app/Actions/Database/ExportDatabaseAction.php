@@ -73,188 +73,174 @@ class ExportDatabaseAction
             }
         });
         $this->addHeaders($handle, 7);
-        DB::table('part_styles')->orderBy('id')->chunk($this->chunkSize, function (\Illuminate\Support\Collection $collection) use ($handle) {
-            $data = $collection->toArray();
-            foreach ($data as $row) {
-                fputcsv($handle, (array) $row,',','"','\\');
-            }
-        });
-        $this->addHeaders($handle, 8);
         DB::table('part_lists')->orderBy('id')->chunk($this->chunkSize, function (\Illuminate\Support\Collection $collection) use ($handle) {
             $data = $collection->toArray();
             foreach ($data as $row) {
                 fputcsv($handle, (array) $row,',','"','\\');
             }
         });
-        $this->addHeaders($handle, 9);
+        $this->addHeaders($handle, 8);
         DB::table('part_list_items')->orderBy('id')->chunk($this->chunkSize, function (\Illuminate\Support\Collection $collection) use ($handle) {
             $data = $collection->toArray();
             foreach ($data as $row) {
                 fputcsv($handle, (array) $row,',','"','\\');
             }
         });
-        $this->addHeaders($handle, 10);
+        $this->addHeaders($handle, 9);
         DB::table('contacts')->orderBy('id')->chunk($this->chunkSize, function (\Illuminate\Support\Collection $collection) use ($handle) {
             $data = $collection->toArray();
             foreach ($data as $row) {
                 fputcsv($handle, (array) $row,',','"','\\');
             }
         });
-        $this->addHeaders($handle, 11);
-        DB::table('part_part_style')->orderBy('id')->chunk($this->chunkSize, function (\Illuminate\Support\Collection $collection) use ($handle) {
-            $data = $collection->toArray();
-            foreach ($data as $row) {
-                fputcsv($handle, (array) $row,',','"','\\');
-            }
-        });
-        $this->addHeaders($handle, 12);
+        $this->addHeaders($handle, 10);
         DB::table('audio')->orderBy('id')->chunk($this->chunkSize, function (\Illuminate\Support\Collection $collection) use ($handle) {
             $data = $collection->toArray();
             foreach ($data as $row) {
                 fputcsv($handle, (array) $row,',','"','\\');
             }
         });
-        $this->addHeaders($handle, 13);
+        $this->addHeaders($handle, 11);
         DB::table('pdfs')->orderBy('id')->chunk($this->chunkSize, function (\Illuminate\Support\Collection $collection) use ($handle) {
             $data = $collection->toArray();
             foreach ($data as $row) {
                 fputcsv($handle, (array) $row,',','"','\\');
             }
         });
-        $this->addHeaders($handle, 14);
+        $this->addHeaders($handle, 12);
         DB::table('images')->orderBy('id')->chunk($this->chunkSize, function (\Illuminate\Support\Collection $collection) use ($handle) {
             $data = $collection->toArray();
             foreach ($data as $row) {
                 fputcsv($handle, (array) $row,',','"','\\');
             }
         });
-        $this->addHeaders($handle, 15);
+        $this->addHeaders($handle, 13);
         DB::table('audio_part')->orderBy('id')->chunk($this->chunkSize, function (\Illuminate\Support\Collection $collection) use ($handle) {
             $data = $collection->toArray();
             foreach ($data as $row) {
                 fputcsv($handle, (array) $row,',','"','\\');
             }
         });
-        $this->addHeaders($handle, 16);
+        $this->addHeaders($handle, 14);
         DB::table('part_pdf')->orderBy('id')->chunk($this->chunkSize, function (\Illuminate\Support\Collection $collection) use ($handle) {
             $data = $collection->toArray();
             foreach ($data as $row) {
                 fputcsv($handle, (array) $row,',','"','\\');
             }
         });
-        $this->addHeaders($handle, 17);
+        $this->addHeaders($handle, 15);
         DB::table('image_part')->orderBy('id')->chunk($this->chunkSize, function (\Illuminate\Support\Collection $collection) use ($handle) {
             $data = $collection->toArray();
             foreach ($data as $row) {
                 fputcsv($handle, (array) $row,',','"','\\');
             }
         });
-        $this->addHeaders($handle, 18);
+        $this->addHeaders($handle, 16);
         DB::table('source_types')->orderBy('id')->chunk($this->chunkSize, function (\Illuminate\Support\Collection $collection) use ($handle) {
             $data = $collection->toArray();
             foreach ($data as $row) {
                 fputcsv($handle, (array) $row,',','"','\\');
             }
         });
-        $this->addHeaders($handle, 19);
+        $this->addHeaders($handle, 17);
         DB::table('authors')->orderBy('id')->chunk($this->chunkSize, function (\Illuminate\Support\Collection $collection) use ($handle) {
             $data = $collection->toArray();
             foreach ($data as $row) {
                 fputcsv($handle, (array) $row,',','"','\\');
             }
         });
-        $this->addHeaders($handle, 20);
+        $this->addHeaders($handle, 18);
         DB::table('publishers')->orderBy('id')->chunk($this->chunkSize, function (\Illuminate\Support\Collection $collection) use ($handle) {
             $data = $collection->toArray();
             foreach ($data as $row) {
                 fputcsv($handle, (array) $row,',','"','\\');
             }
         });
-        $this->addHeaders($handle, 21);
+        $this->addHeaders($handle, 19);
         DB::table('editors')->orderBy('id')->chunk($this->chunkSize, function (\Illuminate\Support\Collection $collection) use ($handle) {
             $data = $collection->toArray();
             foreach ($data as $row) {
                 fputcsv($handle, (array) $row,',','"','\\');
             }
         });
-        $this->addHeaders($handle, 22);
+        $this->addHeaders($handle, 20);
         DB::table('cities')->orderBy('id')->chunk($this->chunkSize, function (\Illuminate\Support\Collection $collection) use ($handle) {
             $data = $collection->toArray();
             foreach ($data as $row) {
                 fputcsv($handle, (array) $row,',','"','\\');
             }
         });
-        $this->addHeaders($handle, 23);
+        $this->addHeaders($handle, 21);
         DB::table('states')->orderBy('id')->chunk($this->chunkSize, function (\Illuminate\Support\Collection $collection) use ($handle) {
             $data = $collection->toArray();
             foreach ($data as $row) {
                 fputcsv($handle, (array) $row,',','"','\\');
             }
         });
-        $this->addHeaders($handle, 24);
+        $this->addHeaders($handle, 22);
         DB::table('countries')->orderBy('id')->chunk($this->chunkSize, function (\Illuminate\Support\Collection $collection) use ($handle) {
             $data = $collection->toArray();
             foreach ($data as $row) {
                 fputcsv($handle, (array) $row,',','"','\\');
             }
         });
-        $this->addHeaders($handle, 25);
+        $this->addHeaders($handle, 23);
         DB::table('locations')->orderBy('id')->chunk($this->chunkSize, function (\Illuminate\Support\Collection $collection) use ($handle) {
             $data = $collection->toArray();
             foreach ($data as $row) {
                 fputcsv($handle, (array) $row,',','"','\\');
             }
         });
-        $this->addHeaders($handle, 26);
+        $this->addHeaders($handle, 24);
         DB::table('conferences')->orderBy('id')->chunk($this->chunkSize, function (\Illuminate\Support\Collection $collection) use ($handle) {
             $data = $collection->toArray();
             foreach ($data as $row) {
                 fputcsv($handle, (array) $row,',','"','\\');
             }
         });
-        $this->addHeaders($handle, 27);
+        $this->addHeaders($handle, 25);
         DB::table('journals')->orderBy('id')->chunk($this->chunkSize, function (\Illuminate\Support\Collection $collection) use ($handle) {
             $data = $collection->toArray();
             foreach ($data as $row) {
                 fputcsv($handle, (array) $row,',','"','\\');
             }
         });
-        $this->addHeaders($handle, 28);
+        $this->addHeaders($handle, 26);
         DB::table('source_statuses')->orderBy('id')->chunk($this->chunkSize, function (\Illuminate\Support\Collection $collection) use ($handle) {
             $data = $collection->toArray();
             foreach ($data as $row) {
                 fputcsv($handle, (array) $row,',','"','\\');
             }
         });
-        $this->addHeaders($handle, 29);
+        $this->addHeaders($handle, 27);
         DB::table('sources')->orderBy('id')->chunk($this->chunkSize, function (\Illuminate\Support\Collection $collection) use ($handle) {
             $data = $collection->toArray();
             foreach ($data as $row) {
                 fputcsv($handle, (array) $row,',','"','\\');
             }
         });
-        $this->addHeaders($handle, 30);
+        $this->addHeaders($handle, 28);
         DB::table('author_source')->orderBy('id')->chunk($this->chunkSize, function (\Illuminate\Support\Collection $collection) use ($handle) {
             $data = $collection->toArray();
             foreach ($data as $row) {
                 fputcsv($handle, (array) $row,',','"','\\');
             }
         });
-        $this->addHeaders($handle, 31);
+        $this->addHeaders($handle, 29);
         DB::table('editor_source')->orderBy('id')->chunk($this->chunkSize, function (\Illuminate\Support\Collection $collection) use ($handle) {
             $data = $collection->toArray();
             foreach ($data as $row) {
                 fputcsv($handle, (array) $row,',','"','\\');
             }
         });
-        $this->addHeaders($handle, 32);
+        $this->addHeaders($handle, 30);
         DB::table('source_source_status')->orderBy('id')->chunk($this->chunkSize, function (\Illuminate\Support\Collection $collection) use ($handle) {
             $data = $collection->toArray();
             foreach ($data as $row) {
                 fputcsv($handle, (array) $row,',','"','\\');
             }
         });
-        $this->addHeaders($handle, 33);
+        $this->addHeaders($handle, 31);
         DB::table('citations')->orderBy('id')->chunk($this->chunkSize, function (\Illuminate\Support\Collection $collection) use ($handle) {
             $data = $collection->toArray();
             foreach ($data as $row) {
