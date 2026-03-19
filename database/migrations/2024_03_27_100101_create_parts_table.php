@@ -16,6 +16,7 @@ return new class extends Migration
             $table->morphs('partable');
             $table->foreignId('part_type_id')->constrained();
             $table->unsignedTinyInteger('position');
+            $table->unsignedTinyInteger('style')->nullable();
             $table->text('text')->nullable();
             $table->timestamps();
         });

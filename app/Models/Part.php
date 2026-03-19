@@ -15,6 +15,7 @@ class Part extends Model
     protected $fillable = [
         'part_type_id',
         'position',
+        'style',
         'text',
     ];
 

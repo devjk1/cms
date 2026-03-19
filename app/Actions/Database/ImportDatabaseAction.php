@@ -123,9 +123,10 @@ class ImportDatabaseAction
                 'partable_id'   => $this->convertInt($row[2]),
                 'part_type_id'  => $this->convertInt($row[3]),
                 'position'      => $this->convertInt($row[4]),
-                'text'          => $this->convertString($row[5]),
-                'created_at'    => $this->convertTimestamp($row[6]),
-                'updated_at'    => $this->convertTimestamp($row[7]),
+                'style'         => $this->convertString($row[5]),
+                'text'          => $this->convertString($row[6]),
+                'created_at'    => $this->convertTimestamp($row[7]),
+                'updated_at'    => $this->convertTimestamp($row[8]),
             ];
         }
         // tags

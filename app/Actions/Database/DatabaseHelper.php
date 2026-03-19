@@ -46,7 +46,7 @@ trait DatabaseHelper
         ['id','user_id','name','slug','seo','published_at','created_at','updated_at'],
         ['id','name','published_at','created_at','updated_at'],
         ['id','name','created_at','updated_at'],
-        ['id','partable_type','partable_id','part_type_id','position','text','created_at','updated_at'],
+        ['id','partable_type','partable_id','part_type_id','position','style','text','created_at','updated_at'],
         ['id','name','created_at','updated_at'],
         ['id','page_id','tag_id','created_at','updated_at'],
         ['id','part_id','position','created_at','updated_at'],
