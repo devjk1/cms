@@ -1,11 +1,11 @@
 <script setup>
-import TableButton from "@/components/table/TableButton.vue";
-import TableLink from "@/components/table/TableLink.vue";
+import { computed } from "vue";
 
 const props = defineProps({
-    href: {
-        type: String,
-        required: true,
+    level: {
+        type: Number,
+        required: false,
+        default: 1,
     },
 });
 const emit = defineEmits([
@@ -14,37 +14,43 @@ const emit = defineEmits([
 const cancel = () => {
     emit("cancel");
 };
-const classes = "text-xl tracking-wider";
+const modalClasses = computed(() => {
+    const mClasses = {
+        1: "z-20",
+        2: "z-40",
+        3: "z-60",
+    };
+    return mClasses[props.level];
+});
+const backgroundClasses = computed(() => {
+    const bgClasses = {
+        1: "z-10",
+        2: "z-30",
+        3: "z-50",
+    };
+    return bgClasses[props.level];
+});
 const message = "Are you sure you want to navigate away to";
 </script>
 
 <template>
-    <div
-        class="grid grid-cols-12 gap-2"
-        :class="classes"
-    >
-        <div class="col-span-8">
-            <span>{{ message }}</span>
-            <span class="ml-1 font-bold">{{ href }}</span>
-            <span class="ml-1">?</span>
+    <div>
+        <div
+            class="fixed inset-0 bg-black opacity-85"
+            :class="backgroundClasses"
+        ></div>
+
+        <div
+            @click.self="cancel"
+            class="fixed inset-0 flex justify-center items-center bg-transparent"
+            :class="modalClasses"
+        >
+            <div class="flex flex-col gap-4 max-w-3xl p-8 rounded-md bg-brand-modal">
+                <slot />
+                <div class="mt-4 sm:flex sm:justify-end sm:items-center sm:gap-3">
+                    <slot name="buttons" />
+                </div>
+            </div>
         </div>
-        <span class="col-span-2">
-        </span>
-        <TableButton
-            @click="cancel"
-            title="Cancel"
-            status="gray"
-            class="col-span-1"
-        >
-            Cancel
-        </TableButton>
-        <TableLink
-            :href="href"
-            as="a"
-            :new-tab="true"
-            title="Confirm"
-        >
-            Confirm
-        </TableLink>
     </div>
 </template>

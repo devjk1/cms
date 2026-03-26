@@ -15,6 +15,9 @@ import { useModals } from "@/composables/modals.js";
 import ModalImage from "@/components/modal/ModalImage.vue";
 import Modal from "@/components/modal/Modal.vue";
 import ModalExternalLink from "@/components/modal/ModalExternalLink.vue";
+import ModalText from "@/components/modal/ModalText.vue";
+import ModalButton from "@/components/modal/ModalButton.vue";
+import ModalLink from "@/components/modal/ModalLink.vue";
 
 const { listItemEmptyLength, partListItemStartEndStyle } = useEditors();
 const { showingModal, showingModal2, showModal, showModal2, hideModal, hideModal2 } = useModals();
@@ -273,18 +276,22 @@ const hideNavigateToExternalLink = () => {
             v-show="showingModal"
             @click="hideModal"
         />
-        <ModalBackground
+        <ModalExternalLink
             v-show="showingModal2"
-            @click="hideNavigateToExternalLink"
-        />
-        <Modal
-            v-show="showingModal2"
+            @cancel="hideNavigateToExternalLink"
         >
-            <ModalExternalLink
-                :href="externalLink"
-                @cancel="hideNavigateToExternalLink"
-            />
-        </Modal>
+            <ModalText>Are you sure you want to navigate away to</ModalText>
+            <ModalText class="tracking-widest font-semibold">{{ externalLink }}</ModalText>
+            <template #buttons>
+                <ModalButton
+                    @click="hideNavigateToExternalLink"
+                    status="cancel"
+                >
+                    Cancel
+                </ModalButton>
+                <ModalLink :href="externalLink">Confirm</ModalLink>
+            </template>
+        </ModalExternalLink>
     </MainSection>
 
     <FooterSection v-if="$page.props.auth.roles.length">
