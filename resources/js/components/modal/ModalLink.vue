@@ -21,8 +21,6 @@ const classes = computed(() => {
 
 <template>
     <a
-        target="_blank"
-        rel="noopener noreferrer"
         class="block w-full sm:w-auto mt-4 sm:mt-0 text-center px-4 py-1 rounded-md"
         :class="classes"
     >

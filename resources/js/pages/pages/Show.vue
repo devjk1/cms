@@ -290,7 +290,13 @@ const hideNavigateToExternalLink = () => {
                     >
                         Cancel
                     </ModalButton>
-                    <ModalLink :href="externalLink">Confirm</ModalLink>
+                    <ModalLink
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        :href="externalLink"
+                    >
+                        Confirm
+                    </ModalLink>
                 </template>
             </ModalWithButtons>
         </Modal>
