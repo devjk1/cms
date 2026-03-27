@@ -42,7 +42,7 @@ import PagePreview from "@/pages/pages/PagePreview.vue";
 import FormButtonAccent from "@/components/form/FormButtonAccent.vue";
 import ModalAddNewEditor from "@/components/modal/ModalAddNewEditor.vue";
 import ButtonModalAddNewEditor from "@/components/modal/ButtonModalAddNewEditor.vue";
-import ModalExternalLink from "@/components/modal/ModalExternalLink.vue";
+import ModalWithButtons from "@/components/modal/ModalWithButtons.vue";
 import ModalButton from "@/components/modal/ModalButton.vue";
 import ModalLink from "@/components/modal/ModalLink.vue";
 import ModalText from "@/components/modal/ModalText.vue";
@@ -1096,7 +1096,7 @@ const togglePreview = () => {
             @cancel="hideNavigateAwayModal"
             :level="2"
         >
-            <ModalExternalLink>
+            <ModalWithButtons>
                 <ModalText>You will lose all unsaved progress.  Are you sure you want to navigate away to</ModalText>
                 <ModalText class="tracking-widest font-semibold">{{ `Edit "${navigateAwayName}"` }}</ModalText>
                 <template #buttons>
@@ -1108,7 +1108,7 @@ const togglePreview = () => {
                     </ModalButton>
                     <ModalLink :href="navigateAwayHref">Confirm</ModalLink>
                 </template>
-            </ModalExternalLink>
+            </ModalWithButtons>
         </Modal>
         <Modal
             v-show="showingModal4"
