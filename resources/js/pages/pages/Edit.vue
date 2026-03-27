@@ -37,7 +37,6 @@ import FooterButtonAccent from "@/components/footer/FooterButtonAccent.vue";
 import FormButtonControl from "@/components/form/FormButtonControl.vue";
 import PageHeader from "@/components/PageHeader.vue";
 import ModalButtonEdit from "@/components/modal/ModalButtonEdit.vue";
-import ModalNavigateAway from "@/components/modal/ModalNavigateAway.vue";
 import PagePreview from "@/pages/pages/PagePreview.vue";
 import FormButtonAccent from "@/components/form/FormButtonAccent.vue";
 import ModalAddNewEditor from "@/components/modal/ModalAddNewEditor.vue";
