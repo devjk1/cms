@@ -22,9 +22,13 @@
     --color-brand-modal-3:          oklch(26% 0.013 285.805);
 
     --color-brand-success:          oklch(52.7% 0.154 150.069);
+    --color-brand-success-hover:    oklch(59.7% 0.154 150.069);
     --color-brand-warning:          oklch(74% 0.162 75.834);
+    --color-brand-warning-hover:    oklch(81% 0.162 75.834);
     --color-brand-fail:             oklch(50.5% 0.213 27.518);
     --color-brand-fail-hover:       oklch(57.5% 0.213 27.518);
+    --color-brand-cancel:           oklch(40% 0.017 285.786);
+    --color-brand-cancel-hover:     oklch(47% 0.017 285.786);
 
     --breakpoint-3xl:               112rem;
     --breakpoint-4xl:               128rem;

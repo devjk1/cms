@@ -14,7 +14,10 @@ import ModalBackground from "@/components/modal/ModalBackground.vue";
 import { useModals } from "@/composables/modals.js";
 import ModalImage from "@/components/modal/ModalImage.vue";
 import Modal from "@/components/modal/Modal.vue";
-import ModalExternalLink from "@/components/modal/ModalExternalLink.vue";
+import ModalWithButtons from "@/components/modal/ModalWithButtons.vue";
+import ModalText from "@/components/modal/ModalText.vue";
+import ModalButton from "@/components/modal/ModalButton.vue";
+import ModalLink from "@/components/modal/ModalLink.vue";
 
 const { listItemEmptyLength, partListItemStartEndStyle } = useEditors();
 const { showingModal, showingModal2, showModal, showModal2, hideModal, hideModal2 } = useModals();
@@ -273,17 +276,29 @@ const hideNavigateToExternalLink = () => {
             v-show="showingModal"
             @click="hideModal"
         />
-        <ModalBackground
-            v-show="showingModal2"
-            @click="hideNavigateToExternalLink"
-        />
         <Modal
             v-show="showingModal2"
+            @cancel="hideNavigateToExternalLink"
         >
-            <ModalExternalLink
-                :href="externalLink"
-                @cancel="hideNavigateToExternalLink"
-            />
+            <ModalWithButtons>
+                <ModalText>Are you sure you want to navigate away to</ModalText>
+                <ModalText class="tracking-widest font-semibold">{{ externalLink }}</ModalText>
+                <template #buttons>
+                    <ModalButton
+                        @click="hideNavigateToExternalLink"
+                        status="cancel"
+                    >
+                        Cancel
+                    </ModalButton>
+                    <ModalLink
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        :href="externalLink"
+                    >
+                        Confirm
+                    </ModalLink>
+                </template>
+            </ModalWithButtons>
         </Modal>
     </MainSection>
 

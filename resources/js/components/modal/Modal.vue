@@ -8,21 +8,43 @@ const props = defineProps({
         default: 1,
     },
 });
-const classes = computed(() => {
-    const zClasses = {
-        1: "z-20 bg-brand-modal",
-        2: "z-40 bg-brand-modal-2",
-        3: "z-60 bg-brand-modal-3",
+const emit = defineEmits([
+    "cancel",
+]);
+const cancel = () => {
+    emit("cancel");
+};
+const modalClasses = computed(() => {
+    const mClasses = {
+        1: "z-20",
+        2: "z-40",
+        3: "z-60",
     };
-    return zClasses[props.level];
+    return mClasses[props.level];
+});
+const backgroundClasses = computed(() => {
+    const bgClasses = {
+        1: "z-10",
+        2: "z-30",
+        3: "z-50",
+    };
+    return bgClasses[props.level];
 });
 </script>
 
 <template>
-    <div
-        class="absolute inset-0 m-auto h-3/4 w-full p-4 overflow-y-auto md:w-11/12 lg:w-10/12 xl:w-9/12"
-        :class="classes"
-    >
-        <slot />
+    <div>
+        <div
+            class="fixed inset-0 bg-black opacity-85"
+            :class="backgroundClasses"
+        ></div>
+
+        <div
+            @click.self="cancel"
+            class="fixed inset-0 flex justify-center items-center bg-transparent"
+            :class="modalClasses"
+        >
+            <slot/>
+        </div>
     </div>
 </template>

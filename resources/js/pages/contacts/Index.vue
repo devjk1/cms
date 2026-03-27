@@ -12,12 +12,14 @@ import { inject, watch } from "vue";
 import { formatTime } from "@/helpers.js";
 import TableButton from "@/components/table/TableButton.vue";
 import { useModals } from "@/composables/modals.js";
-import ModalBackground from "@/components/modal/ModalBackground.vue";
 import Modal from "@/components/modal/Modal.vue";
 import FormInputFile from "@/components/form/FormInputFile.vue";
 import TableError from "@/components/table/TableError.vue";
 import { LoaderCircle } from "lucide-vue-next";
 import TableLink from "@/components/table/TableLink.vue";
+import ModalWithButtons from "@/components/modal/ModalWithButtons.vue";
+import ModalButton from "@/components/modal/ModalButton.vue";
+import ModalText from "@/components/modal/ModalText.vue";
 
 const { showingModal, showingModal2, showModal, showModal2, hideModal, hideModal2 } = useModals();
 const { addToast } = inject("toast");
@@ -233,96 +235,67 @@ const hideDeleteForm = () => {
             </template>
         </div>
 
-        <ModalBackground
+        <Modal
             v-show="showingModal"
-            @click="hideUpdateForm"
-        />
-        <Modal v-show="showingModal">
-            <div class="grid grid-cols-12 gap-2">
-                <div class="col-span-12">
-                    <div class="text-lg">
-                        <span>
-                            Replace file for Contact:
-                        </span>
-                        <span class="font-bold ml-2">
-                            '{{ updateForm.name }}'
-                        </span>
-                    </div>
-                </div>
-                <div class="col-span-10">
-                    <FormInputFile
-                        @input="updateForm.file = $event.target.files[0]"
-                        :accept="allowedMimeTypes"
-                        :disabled="form.processing"
-                    />
-                </div>
-                <div class="col-span-1"></div>
-                <div class="col-span-1">
+            @cancel="hideUpdateForm"
+        >
+            <ModalWithButtons>
+                <ModalText>
+                    Replace file for Contact: <span class="font-bold ml-2">"{{ updateForm.name }}"</span>
+                </ModalText>
+                <FormInputFile
+                    @input="updateForm.file = $event.target.files[0]"
+                    :accept="allowedMimeTypes"
+                    :disabled="updateForm.processing || deleteForm.processing"
+                />
+                <TableError :error="updateForm.errors.file" />
+                <template #buttons>
                     <form
                         @submit.prevent="updateFormSubmit"
                         id="updateForm"
                     >
-                        <TableButton
+                        <ModalButton
                             type="submit"
                             form="updateForm"
-                            title="Replace"
-                            :disabled="updateForm.processing"
+                            :disabled="updateForm.processing || deleteForm.processing"
                         >
                             Replace
-                        </TableButton>
+                        </ModalButton>
                     </form>
-                </div>
-                <div class="col-span-12">
-                    <TableError :error="updateForm.errors.file" />
-                </div>
-            </div>
+                </template>
+            </ModalWithButtons>
         </Modal>
 
-        <ModalBackground
+        <Modal
             v-show="showingModal2"
-            @click="hideDeleteForm"
-        />
-        <Modal v-show="showingModal2">
-            <div class="grid grid-cols-12 gap-2">
-                <div class="col-span-12">
-                    <div class="text-lg">
-                        <span>
-                            Are you sure you want to delete Contact:
-                        </span>
-                        <span class="font-bold ml-2">
-                            '{{ deleteForm.name }}'
-                        </span>
-                    </div>
-                </div>
-                <div class="col-span-10">
-                </div>
-                <div class="col-span-1">
-                    <TableButton
+            @cancel="hideDeleteForm"
+        >
+            <ModalWithButtons>
+                <ModalText>
+                    Are you sure you want to delete Contact: <span class="font-bold ml-2">"{{ deleteForm.name }}"</span>
+                </ModalText>
+                <template #buttons>
+                    <ModalButton
                         @click="hideDeleteForm"
-                        type="button"
-                        title="Cancel"
-                        status="gray"
-                        :disabled="form.processing"
+                        status="cancel"
                     >
                         Cancel
-                    </TableButton>
-                </div>
-                <div class="col-span-1">
+                    </ModalButton>
                     <form
                         @submit.prevent="deleteFormSubmit"
                         id="deleteForm"
                     >
-                        <TableButton
+                        <ModalButton
                             type="submit"
+                            status="fail"
                             form="deleteForm"
-                            title="Delete"
-                            :disabled="deleteForm.processing"
+                            :disabled="updateForm.processing || deleteForm.processing"
                         >
                             Delete
-                        </TableButton>
+                        </ModalButton>
                     </form>
-                </div>
-            </div>
+                </template>
+            </ModalWithButtons>
         </Modal>
     </MainSection>
 
