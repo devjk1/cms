@@ -25,6 +25,6 @@ const classes = computed(() => {
         class="w-full sm:w-auto px-4 py-1 rounded-md cursor-pointer"
         :class="classes"
     >
-        Cancel
+        <slot />
     </button>
 </template>
