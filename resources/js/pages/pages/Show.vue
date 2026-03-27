@@ -276,22 +276,24 @@ const hideNavigateToExternalLink = () => {
             v-show="showingModal"
             @click="hideModal"
         />
-        <ModalExternalLink
+        <Modal
             v-show="showingModal2"
             @cancel="hideNavigateToExternalLink"
         >
-            <ModalText>Are you sure you want to navigate away to</ModalText>
-            <ModalText class="tracking-widest font-semibold">{{ externalLink }}</ModalText>
-            <template #buttons>
-                <ModalButton
-                    @click="hideNavigateToExternalLink"
-                    status="cancel"
-                >
-                    Cancel
-                </ModalButton>
-                <ModalLink :href="externalLink">Confirm</ModalLink>
-            </template>
-        </ModalExternalLink>
+            <ModalExternalLink>
+                <ModalText>Are you sure you want to navigate away to</ModalText>
+                <ModalText class="tracking-widest font-semibold">{{ externalLink }}</ModalText>
+                <template #buttons>
+                    <ModalButton
+                        @click="hideNavigateToExternalLink"
+                        status="cancel"
+                    >
+                        Cancel
+                    </ModalButton>
+                    <ModalLink :href="externalLink">Confirm</ModalLink>
+                </template>
+            </ModalExternalLink>
+        </Modal>
     </MainSection>
 
     <FooterSection v-if="$page.props.auth.roles.length">

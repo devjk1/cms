@@ -6,7 +6,6 @@ import ButtonToggleCheckmark from "@/components/button/ButtonToggleCheckmark.vue
 import FormDropdown from "@/components/form/FormDropdown.vue";
 import FormInput from "@/components/form/FormInput.vue";
 import Modal from "@/components/modal/Modal.vue";
-import ModalBackground from "@/components/modal/ModalBackground.vue";
 import ModalCitationTooltip from "@/components/modal/ModalCitationTooltip.vue";
 import InputSearch from "@/components/search/InputSearch.vue";
 import DownMark from "@/components/svg/DownMark.vue";
@@ -1061,27 +1060,16 @@ const togglePreview = () => {
         />
 
         <!--Modal-->
-        <ModalBackground
-            v-show="showingModal"
-            @click="hideAllCitations"
-        />
-        <ModalBackground
-            v-show="showingModal2"
-            @click="hideCitationTooltip"
-            :level="2"
-        />
-        <ModalBackground
-            v-show="showingModal3"
-            @click="hideAddEditorModal"
-        />
         <Modal
             v-show="showingModal2"
+            @cancel="hideCitationTooltip"
             :level="2"
         >
             <ModalCitationTooltip :type="citationPartType" />
         </Modal>
         <Modal
             v-show="showingModal3"
+            @cancel="hideAddEditorModal"
             :level="2"
         >
             <ModalAddNewEditor>
@@ -1131,8 +1119,11 @@ const togglePreview = () => {
             v-for="citation in citations"
             :key="citation.key"
         >
-            <Modal v-show="citation.showing">
-                <div class="grid grid-cols-12 gap-2 p-3">
+            <Modal
+                v-show="citation.showing"
+                @cancel="hideAllCitations"
+            >
+                <div class="grid grid-cols-12 items-end content-start gap-2 p-4 m-auto h-3/4 w-full overflow-y-auto md:w-11/12 lg:w-10/12 xl:w-9/12 bg-brand-modal rounded-md">
                     <div class="col-span-12 text-lg font-bold tracking-widest">[{{ citation.position + 1 }}]</div>
                     <!-- row -->
                     <div class="col-span-3">
