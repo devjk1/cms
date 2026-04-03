@@ -12,7 +12,6 @@ use App\Enums\PartTypes;
 use App\Models\Page;
 use App\Models\PartType;
 use App\Models\User;
-use Illuminate\Support\Facades\App;
 use Illuminate\Support\Facades\DB;
 
 class StorePageAction
@@ -34,6 +33,7 @@ class StorePageAction
         array       $pageEditors,
         ?array      $pageCitations,
         ?array      $pageTags,
+        bool        $pageShouldPublish = false,
     ): Page
     {
         $partTypes = PartType::whereIn(
@@ -48,6 +48,7 @@ class StorePageAction
             $pageEditors,
             $pageCitations,
             $pageTags,
+            $pageShouldPublish,
             $partTypes,
         ) {
             $defaultPartType    = $partTypes->where('name', 'default')->first();
@@ -57,7 +58,7 @@ class StorePageAction
             $imagePartType      = $partTypes->where('name', 'image')->first();
             $figurePartType     = $partTypes->where('name', 'figure')->first();
 
-            if (App::environment('local')) {
+            if ($pageShouldPublish) {
                 $page = $user->pages()->create([
                     'name'          => $pageName,
                     'slug'          => Page::getSlug($pageName),
