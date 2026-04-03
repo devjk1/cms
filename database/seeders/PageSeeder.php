@@ -200,6 +200,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -306,6 +307,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -420,6 +422,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -534,6 +537,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -648,6 +652,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -754,6 +759,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -860,6 +866,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         // Book, Monographs (Online) (8-10)
@@ -967,6 +974,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -1073,6 +1081,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -1187,6 +1196,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         // Books (Foreign Publication or Translated) (11-14)
@@ -1294,6 +1304,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -1424,6 +1435,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -1530,6 +1542,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -1636,6 +1649,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         // Book w Chapter Title (15-16)
@@ -1743,6 +1757,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -1865,6 +1880,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         // Book w Editors (17-18)
@@ -1980,6 +1996,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -2094,6 +2111,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         // Book With Series Title, Volume Title, and Edition (19)
@@ -2201,6 +2219,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         // Conference Paper Presentation (20-23)
@@ -2332,6 +2351,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -2438,6 +2458,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -2552,6 +2573,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -2666,6 +2688,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         // Conference Paper Printed (24-30)
@@ -2781,6 +2804,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -2887,6 +2911,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -2993,6 +3018,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -3099,6 +3125,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -3213,6 +3240,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -3319,6 +3347,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -3425,6 +3454,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         // Conference with DOI (31-32)
@@ -3532,6 +3562,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -3662,6 +3693,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         // Conference with Editors (33-34)
@@ -3785,6 +3817,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -3915,6 +3948,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         // Conference Location (35-36)
@@ -4054,6 +4088,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -4168,6 +4203,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         // Conference Paper Online (37-39)
@@ -4275,6 +4311,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -4381,6 +4418,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -4511,6 +4549,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         // Conference Proceedings Online (40-41)
@@ -4618,6 +4657,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -4764,6 +4804,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         // Course (42-43)
@@ -4871,6 +4912,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -4977,6 +5019,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         // Dataset (44-47)
@@ -5100,6 +5143,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -5206,6 +5250,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -5312,6 +5357,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -5418,6 +5464,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         // Handbook (48-50)
@@ -5525,6 +5572,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -5631,6 +5679,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -5737,6 +5786,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         // Lecture (51-53)
@@ -5844,6 +5894,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -5950,6 +6001,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -6056,6 +6108,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         // Legal (54-60)
@@ -6163,6 +6216,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -6269,6 +6323,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -6375,6 +6430,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -6481,6 +6537,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -6587,6 +6644,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -6693,6 +6751,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -6799,6 +6858,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         // News (61-64)
@@ -6906,6 +6966,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -7012,6 +7073,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -7118,6 +7180,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -7224,6 +7287,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         // Online Video (65-66)
@@ -7331,6 +7395,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -7437,6 +7502,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         // Patent (67-73)
@@ -7544,6 +7610,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -7658,6 +7725,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -7772,6 +7840,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -7918,6 +7987,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -8024,6 +8094,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -8130,6 +8201,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -8236,6 +8308,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         // Periodical (74-92)
@@ -8351,6 +8424,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -8497,6 +8571,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -8635,6 +8710,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -8749,6 +8825,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -8887,6 +8964,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -9033,6 +9111,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -9147,6 +9226,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -9253,6 +9333,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -9359,6 +9440,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -9465,6 +9547,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -9571,6 +9654,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -9693,6 +9777,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -9799,6 +9884,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -9905,6 +9991,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -10051,6 +10138,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -10197,6 +10285,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -10343,6 +10432,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -10449,6 +10539,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -10555,6 +10646,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         // Periodical with Article ID (93-94)
@@ -10702,6 +10794,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -10832,6 +10925,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         // Periodicals Online (95)
@@ -10955,6 +11049,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         // Periodical Virtual Journal (96-98)
@@ -11078,6 +11173,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -11184,6 +11280,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -11290,6 +11387,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         // Reports (99-103)
@@ -11413,6 +11511,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -11527,6 +11626,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -11641,6 +11741,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -11755,6 +11856,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -11877,6 +11979,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         // Report Online (104-111)
@@ -11992,6 +12095,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -12098,6 +12202,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -12204,6 +12309,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -12310,6 +12416,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -12416,6 +12523,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -12522,6 +12630,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -12628,6 +12737,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -12758,6 +12868,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         // Software
@@ -12865,6 +12976,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -13011,6 +13123,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -13117,6 +13230,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         // Standard
@@ -13224,6 +13338,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -13330,6 +13445,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -13436,6 +13552,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -13542,6 +13659,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         // Thesis
@@ -13649,6 +13767,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -13755,6 +13874,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -13861,6 +13981,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -13967,6 +14088,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -14073,6 +14195,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -14179,6 +14302,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -14285,6 +14409,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         // Govt Doc
@@ -14392,6 +14517,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         // Unpublished
@@ -14499,6 +14625,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -14605,6 +14732,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -14711,6 +14839,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         $this->storePageAction->execute(
@@ -14841,6 +14970,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
 
         // Website
@@ -14948,6 +15078,7 @@ class PageSeeder extends Seeder
                 ],
             ],
             [],
+            true,
         );
     }
 
