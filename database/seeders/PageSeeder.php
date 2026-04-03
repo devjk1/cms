@@ -199,7 +199,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'book',
+                ],
+            ],
             true,
         );
 
@@ -306,7 +311,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'book',
+                ],
+            ],
             true,
         );
 
@@ -421,7 +431,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'book',
+                ],
+            ],
             true,
         );
 
@@ -536,7 +551,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'book',
+                ],
+            ],
             true,
         );
 
@@ -651,7 +671,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'book',
+                ],
+            ],
             true,
         );
 
@@ -758,7 +783,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'book',
+                ],
+            ],
             true,
         );
 
@@ -865,7 +895,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'book',
+                ],
+            ],
             true,
         );
 
@@ -973,7 +1008,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'book monograph',
+                ],
+            ],
             true,
         );
 
@@ -1080,7 +1120,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'book monograph',
+                ],
+            ],
             true,
         );
 
@@ -1195,7 +1240,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'book monograph',
+                ],
+            ],
             true,
         );
 
@@ -1303,7 +1353,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'book translated',
+                ],
+            ],
             true,
         );
 
@@ -1434,7 +1489,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'book translated',
+                ],
+            ],
             true,
         );
 
@@ -1541,7 +1601,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'book translated',
+                ],
+            ],
             true,
         );
 
@@ -1648,7 +1713,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'book translated',
+                ],
+            ],
             true,
         );
 
@@ -1756,7 +1826,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'book chapter title',
+                ],
+            ],
             true,
         );
 
@@ -1879,7 +1954,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'book chapter title',
+                ],
+            ],
             true,
         );
 
@@ -1995,7 +2075,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'book editors',
+                ],
+            ],
             true,
         );
 
@@ -2110,7 +2195,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'book editors',
+                ],
+            ],
             true,
         );
 
@@ -2218,7 +2308,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'book series',
+                ],
+            ],
             true,
         );
 
@@ -2350,7 +2445,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'conference presentation',
+                ],
+            ],
             true,
         );
 
@@ -2457,7 +2557,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'conference presentation',
+                ],
+            ],
             true,
         );
 
@@ -2572,7 +2677,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'conference presentation',
+                ],
+            ],
             true,
         );
 
@@ -2687,7 +2797,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'conference presentation',
+                ],
+            ],
             true,
         );
 
@@ -2803,7 +2918,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'conference printed',
+                ],
+            ],
             true,
         );
 
@@ -2910,7 +3030,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'conference printed',
+                ],
+            ],
             true,
         );
 
@@ -3017,7 +3142,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'conference printed',
+                ],
+            ],
             true,
         );
 
@@ -3124,7 +3254,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'conference printed',
+                ],
+            ],
             true,
         );
 
@@ -3239,7 +3374,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'conference printed',
+                ],
+            ],
             true,
         );
 
@@ -3346,7 +3486,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'conference printed',
+                ],
+            ],
             true,
         );
 
@@ -3453,7 +3598,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'conference printed',
+                ],
+            ],
             true,
         );
 
@@ -3561,7 +3711,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'conference doi',
+                ],
+            ],
             true,
         );
 
@@ -3692,7 +3847,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'conference doi',
+                ],
+            ],
             true,
         );
 
@@ -3816,7 +3976,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'conference editors',
+                ],
+            ],
             true,
         );
 
@@ -3947,7 +4112,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'conference editors',
+                ],
+            ],
             true,
         );
 
@@ -4087,7 +4257,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'conference location',
+                ],
+            ],
             true,
         );
 
@@ -4202,7 +4377,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'conference location',
+                ],
+            ],
             true,
         );
 
@@ -4310,7 +4490,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'conference online',
+                ],
+            ],
             true,
         );
 
@@ -4417,7 +4602,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'conference online',
+                ],
+            ],
             true,
         );
 
@@ -4548,7 +4738,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'conference online',
+                ],
+            ],
             true,
         );
 
@@ -4656,7 +4851,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'conference online',
+                ],
+            ],
             true,
         );
 
@@ -4803,7 +5003,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'conference online',
+                ],
+            ],
             true,
         );
 
@@ -4911,7 +5116,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'course',
+                ],
+            ],
             true,
         );
 
@@ -5018,7 +5228,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'course',
+                ],
+            ],
             true,
         );
 
@@ -5142,7 +5357,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'dataset',
+                ],
+            ],
             true,
         );
 
@@ -5249,7 +5469,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'dataset',
+                ],
+            ],
             true,
         );
 
@@ -5356,7 +5581,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'dataset',
+                ],
+            ],
             true,
         );
 
@@ -5463,7 +5693,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'dataset',
+                ],
+            ],
             true,
         );
 
@@ -5571,7 +5806,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'handbook',
+                ],
+            ],
             true,
         );
 
@@ -5678,7 +5918,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'handbook',
+                ],
+            ],
             true,
         );
 
@@ -5785,7 +6030,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'handbook',
+                ],
+            ],
             true,
         );
 
@@ -5893,7 +6143,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'lecture',
+                ],
+            ],
             true,
         );
 
@@ -6000,7 +6255,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'lecture',
+                ],
+            ],
             true,
         );
 
@@ -6107,7 +6367,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'lecture',
+                ],
+            ],
             true,
         );
 
@@ -6215,7 +6480,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'legal',
+                ],
+            ],
             true,
         );
 
@@ -6322,7 +6592,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'legal',
+                ],
+            ],
             true,
         );
 
@@ -6429,7 +6704,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'legal',
+                ],
+            ],
             true,
         );
 
@@ -6536,7 +6816,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'legal',
+                ],
+            ],
             true,
         );
 
@@ -6643,7 +6928,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'legal',
+                ],
+            ],
             true,
         );
 
@@ -6750,7 +7040,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'legal',
+                ],
+            ],
             true,
         );
 
@@ -6857,7 +7152,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'legal',
+                ],
+            ],
             true,
         );
 
@@ -6965,7 +7265,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'news',
+                ],
+            ],
             true,
         );
 
@@ -7072,7 +7377,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'news',
+                ],
+            ],
             true,
         );
 
@@ -7179,7 +7489,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'news',
+                ],
+            ],
             true,
         );
 
@@ -7286,7 +7601,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'news',
+                ],
+            ],
             true,
         );
 
@@ -7394,7 +7714,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'online video',
+                ],
+            ],
             true,
         );
 
@@ -7501,7 +7826,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'online video',
+                ],
+            ],
             true,
         );
 
@@ -7609,7 +7939,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'patent',
+                ],
+            ],
             true,
         );
 
@@ -7724,7 +8059,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'patent',
+                ],
+            ],
             true,
         );
 
@@ -7839,7 +8179,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'patent',
+                ],
+            ],
             true,
         );
 
@@ -7986,7 +8331,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'patent',
+                ],
+            ],
             true,
         );
 
@@ -8093,7 +8443,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'patent',
+                ],
+            ],
             true,
         );
 
@@ -8200,7 +8555,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'patent',
+                ],
+            ],
             true,
         );
 
@@ -8307,7 +8667,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'patent',
+                ],
+            ],
             true,
         );
 
@@ -8423,7 +8788,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'periodical',
+                ],
+            ],
             true,
         );
 
@@ -8570,7 +8940,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'periodical',
+                ],
+            ],
             true,
         );
 
@@ -8709,7 +9084,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'periodical',
+                ],
+            ],
             true,
         );
 
@@ -8824,7 +9204,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'periodical',
+                ],
+            ],
             true,
         );
 
@@ -8963,7 +9348,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'periodical',
+                ],
+            ],
             true,
         );
 
@@ -9110,7 +9500,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'periodical',
+                ],
+            ],
             true,
         );
 
@@ -9225,7 +9620,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'periodical',
+                ],
+            ],
             true,
         );
 
@@ -9332,7 +9732,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'periodical',
+                ],
+            ],
             true,
         );
 
@@ -9439,7 +9844,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'periodical',
+                ],
+            ],
             true,
         );
 
@@ -9546,7 +9956,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'periodical',
+                ],
+            ],
             true,
         );
 
@@ -9653,7 +10068,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'periodical',
+                ],
+            ],
             true,
         );
 
@@ -9776,7 +10196,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'periodical',
+                ],
+            ],
             true,
         );
 
@@ -9883,7 +10308,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'periodical',
+                ],
+            ],
             true,
         );
 
@@ -9990,7 +10420,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'periodical',
+                ],
+            ],
             true,
         );
 
@@ -10137,7 +10572,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'periodical',
+                ],
+            ],
             true,
         );
 
@@ -10284,7 +10724,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'periodical',
+                ],
+            ],
             true,
         );
 
@@ -10431,7 +10876,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'periodical',
+                ],
+            ],
             true,
         );
 
@@ -10538,7 +10988,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'periodical',
+                ],
+            ],
             true,
         );
 
@@ -10645,7 +11100,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'periodical',
+                ],
+            ],
             true,
         );
 
@@ -10793,7 +11253,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'periodical article',
+                ],
+            ],
             true,
         );
 
@@ -10924,7 +11389,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'periodical article',
+                ],
+            ],
             true,
         );
 
@@ -11048,7 +11518,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'periodical online',
+                ],
+            ],
             true,
         );
 
@@ -11172,7 +11647,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'periodical virtual journal',
+                ],
+            ],
             true,
         );
 
@@ -11279,7 +11759,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'periodical virtual journal',
+                ],
+            ],
             true,
         );
 
@@ -11386,7 +11871,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'periodical virtual journal',
+                ],
+            ],
             true,
         );
 
@@ -11510,7 +12000,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'report',
+                ],
+            ],
             true,
         );
 
@@ -11625,7 +12120,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'report',
+                ],
+            ],
             true,
         );
 
@@ -11740,7 +12240,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'report',
+                ],
+            ],
             true,
         );
 
@@ -11855,7 +12360,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'report',
+                ],
+            ],
             true,
         );
 
@@ -11978,7 +12488,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'report',
+                ],
+            ],
             true,
         );
 
@@ -12094,7 +12609,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'report online',
+                ],
+            ],
             true,
         );
 
@@ -12201,7 +12721,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'report online',
+                ],
+            ],
             true,
         );
 
@@ -12308,7 +12833,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'report online',
+                ],
+            ],
             true,
         );
 
@@ -12415,7 +12945,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'report online',
+                ],
+            ],
             true,
         );
 
@@ -12522,7 +13057,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'report online',
+                ],
+            ],
             true,
         );
 
@@ -12629,7 +13169,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'report online',
+                ],
+            ],
             true,
         );
 
@@ -12736,7 +13281,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'report online',
+                ],
+            ],
             true,
         );
 
@@ -12867,7 +13417,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'report online',
+                ],
+            ],
             true,
         );
 
@@ -12975,7 +13530,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'software',
+                ],
+            ],
             true,
         );
 
@@ -13122,7 +13682,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'software',
+                ],
+            ],
             true,
         );
 
@@ -13229,7 +13794,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'software',
+                ],
+            ],
             true,
         );
 
@@ -13337,7 +13907,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'standard',
+                ],
+            ],
             true,
         );
 
@@ -13444,7 +14019,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'standard',
+                ],
+            ],
             true,
         );
 
@@ -13551,7 +14131,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'standard',
+                ],
+            ],
             true,
         );
 
@@ -13658,7 +14243,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'standard',
+                ],
+            ],
             true,
         );
 
@@ -13766,7 +14356,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'thesis',
+                ],
+            ],
             true,
         );
 
@@ -13873,7 +14468,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'thesis',
+                ],
+            ],
             true,
         );
 
@@ -13980,7 +14580,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'thesis',
+                ],
+            ],
             true,
         );
 
@@ -14087,7 +14692,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'thesis',
+                ],
+            ],
             true,
         );
 
@@ -14194,7 +14804,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'thesis',
+                ],
+            ],
             true,
         );
 
@@ -14301,7 +14916,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'thesis',
+                ],
+            ],
             true,
         );
 
@@ -14408,7 +15028,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'thesis',
+                ],
+            ],
             true,
         );
 
@@ -14516,7 +15141,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'govt doc',
+                ],
+            ],
             true,
         );
 
@@ -14624,7 +15254,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'unpublished',
+                ],
+            ],
             true,
         );
 
@@ -14731,7 +15366,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'unpublished',
+                ],
+            ],
             true,
         );
 
@@ -14838,7 +15478,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'unpublished',
+                ],
+            ],
             true,
         );
 
@@ -14969,7 +15614,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'unpublished',
+                ],
+            ],
             true,
         );
 
@@ -15077,7 +15727,12 @@ class PageSeeder extends Seeder
                     ],
                 ],
             ],
-            [],
+            [
+                [
+                    'id' => null,
+                    'name' => 'website',
+                ],
+            ],
             true,
         );
     }
