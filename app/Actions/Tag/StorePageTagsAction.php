@@ -21,7 +21,12 @@ class StorePageTagsAction
 
         foreach ($tagsData as $tagData) {
             if ($tagData['id'] === null) {
-                $newTags[] = ['name' => $tagData['name']];
+                $existingTag = Tag::where('name', $tagData['name'])->first();
+                if ($existingTag) {
+                    $existingTags[] = $existingTag->id;
+                } else {
+                    $newTags[] = ['name' => $tagData['name']];
+                }
             } else {
                 $existingTags[] = $tagData['id'];
             }
