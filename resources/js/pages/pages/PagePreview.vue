@@ -80,16 +80,12 @@ const user = computed(() => page.props.auth.user.data.name);
                 <div class="col-span-12 grid grid-cols-12 gap-2">
                     <template v-for="audio in part.audios" :key="audio.key">
                         <div class="col-span-12 -mb-2">
-                            {{ audio.name }}
+                            <span>{{ audio.name }}</span>
+                            <DownloadMark class="size-7 inline ml-2" />
                         </div>
-                        <div class="col-span-8">
+                        <div class="col-span-12">
                             <AudioPlayer
                                 :title="audio.name"
-                            />
-                        </div>
-                        <div class="col-span-4 self-center">
-                            <DownloadMark
-                                class="size-7"
                             />
                         </div>
                     </template>
@@ -99,12 +95,15 @@ const user = computed(() => page.props.auth.user.data.name);
             <template v-else-if="part.type === 'pdf'">
                 <div class="col-span-12 grid grid-cols-12 gap-2">
                     <template v-for="pdf in part.pdfs" :key="pdf.key">
-                        <div class="col-span-12 -mb-2">
-                            {{ pdf.name }}
+                        <div class="col-span-12 justify-self-center">
+                            <span>{{ pdf.name }}</span>
+                            <DownloadMark class="size-7 inline ml-2" />
                         </div>
-                        <div class="col-span-4 self-center">
-                            <DownloadMark
-                                class="size-7"
+                        <div class="col-span-12 justify-self-center">
+                            <object type="application/pdf"
+                                    width="425px"
+                                    height="580px"
+                                    class="outline outline-brand-border"
                             />
                         </div>
                     </template>
@@ -125,6 +124,7 @@ const user = computed(() => page.props.auth.user.data.name);
                                 :alt="image.alt"
                                 :src="image.url ? image.url : image.previewUrl"
                                 :title="image.name"
+                                class="outline outline-brand-border"
                             />
                         </div>
                     </template>
@@ -148,6 +148,7 @@ const user = computed(() => page.props.auth.user.data.name);
                                 :src="image.url ? image.url : image.previewUrl"
                                 :title="image.name"
                                 size="lg"
+                                class="outline outline-brand-border"
                             />
                         </div>
                         <div class="col-span-12 justify-self-center">

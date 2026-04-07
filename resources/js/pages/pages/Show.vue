@@ -134,27 +134,22 @@ const hideNavigateToExternalLink = () => {
                     <div class="col-span-12 grid grid-cols-12 gap-2">
                         <template v-for="audio in part.audios" :key="audio.id">
                             <div class="col-span-12 -mb-2">
-                                {{ audio.name }}
-                            </div>
-                            <div
-                                v-if="$page.props.auth.roles.includes('Super Admin') || $page.props.auth.roles.includes('Admin')"
-                                class="col-span-8"
-                            >
-                                <AudioPlayer
-                                    :title="audio.name"
-                                    :path="route('download.audios', { id: audio.id })"
-                                />
-                            </div>
-                            <div class="col-span-4 self-center">
                                 <a
                                     v-if="audio.path"
                                     :href="route('download.audios', { id: audio.id })"
                                 >
-                                    <DownloadMark class="size-7" />
+                                    <span>{{ audio.name }}</span>
+                                    <DownloadMark class="size-7 inline ml-2" />
                                 </a>
                                 <DownloadMark
                                     v-else
                                     class="size-7"
+                                />
+                            </div>
+                            <div class="col-span-12">
+                                <AudioPlayer
+                                    :title="audio.name"
+                                    :path="audio.url"
                                 />
                             </div>
                         </template>
@@ -164,19 +159,24 @@ const hideNavigateToExternalLink = () => {
                 <template v-else-if="part.partType.name === 'pdf'">
                     <div class="col-span-12 grid grid-cols-12 gap-2">
                         <template v-for="pdf in part.pdfs" :key="pdf.id">
-                            <div class="col-span-12 -mb-2">
-                                {{ pdf.name }}
-                            </div>
-                            <div class="col-span-4 self-center">
+                            <div class="col-span-12 justify-self-center">
                                 <a
                                     v-if="pdf.path"
                                     :href="route('download.pdfs', { id: pdf.id })"
                                 >
-                                    <DownloadMark class="size-7" />
+                                    <span>{{ pdf.name }}</span>
+                                    <DownloadMark class="size-7 inline ml-2" />
                                 </a>
                                 <DownloadMark
                                     v-else
                                     class="size-7"
+                                />
+                            </div>
+                            <div class="col-span-12 justify-self-center">
+                                <object :data="pdf.url"
+                                        type="application/pdf"
+                                        width="425px"
+                                        height="580px"
                                 />
                             </div>
                         </template>
@@ -186,21 +186,6 @@ const hideNavigateToExternalLink = () => {
                 <template v-else-if="part.partType.name === 'image'">
                     <div class="col-span-12 grid grid-cols-12 gap-2">
                         <template v-for="image in part.images" :key="image.id">
-<!--                            <div class="col-span-12 -mb-2">-->
-<!--                                {{ image.name }}-->
-<!--                            </div>-->
-<!--                            <div class="col-span-4 self-center">-->
-<!--                                <a-->
-<!--                                    v-if="image.path"-->
-<!--                                    :href="route('download.images', { id: image.id })"-->
-<!--                                >-->
-<!--                                    <DownloadMark class="size-7" />-->
-<!--                                </a>-->
-<!--                                <DownloadMark-->
-<!--                                    v-else-->
-<!--                                    class="size-7"-->
-<!--                                />-->
-<!--                            </div>-->
                             <div class="col-span-12 md:col-span-6 lg:col-span-4 xl:col-span-3">
                                 <div
                                     :title="image.name"
