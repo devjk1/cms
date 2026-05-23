@@ -13,6 +13,7 @@ import {
     unpublishedSourceStatusId,
 } from "@/sourceStatuses.js";
 import { computed } from "vue";
+import { useCitations } from "@/composables/citations.js";
 
 const {
     bookSourceTypeId,
@@ -33,6 +34,7 @@ const {
     unpublishedSourceTypeId,
     websiteSourceTypeId,
 } = useSourceTypes();
+const { getCitation } = useCitations();
 const props = defineProps({
     citation: {
         type: Object,
@@ -46,6 +48,7 @@ const navigateToExternalLink = (href) => {
     emit("navigateToExternalLink", href);
 };
 const sourceTypeId = props.citation.source.sourceType.id;
+const formattedCitation = getCitation(props.citation, sourceTypeId);
 
 const authorSection = computed(() => {
     let result = "";
