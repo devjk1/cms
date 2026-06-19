@@ -36,10 +36,7 @@ export function useCitations() {
         return {
             all: "",
             authorSection: "",
-            beforeChapterSection: "",
             chapterSection: "",
-            afterChapterSection: "",
-            govtDocJournalSection: "",
             beforeSourceSection: "",
             sourceSection: "",
             languageSection: "",
@@ -47,21 +44,15 @@ export function useCitations() {
             sourceExtendedSection: "",
             thesisSection: "",
             journalSection: "",
-            journalDetailsSection: "",
-            journalStatusSection: "",
             beforeConferenceSection: "",
             conferenceSection: "",
-            conferenceDetailsSection: "",
             editorSection: "",
             locationSection: "",
             publisherSection: "",
-            afterPublisherSection: "",
             publishedDateSection: "",
             conferenceDateSection: "",
             citationDetailsSection: "",
-            // onlineSection: "",
             beforeAccessedUrlSection: "",
-            // archivedSection: "",
             beforeArchivedUrlSection: "",
             accessedUrl: "",
             archivedUrl: "",
@@ -119,19 +110,13 @@ export function useCitations() {
         result.publisherSection = publisherSection(citation, result);
         result.languageSection = languageSection(citation, result);
         result.publishedDateSection = publishedDateSection(citation, result);
-        // if (citation.source.published_date) {
-        //     result.publishedDateSection = `, ${citation.source.published_date}`;
-        // }
-        // result.all += result.publishedDateSection;
         result.citationDetailsSection = citationDetailsSection(citation, result);
-
 
         result.endSection = endSection(result);
         result.beforeAccessedUrlSection = beforeAccessedUrlSection(citation);
         if (citation.accessed_url) result.accessedUrl = citation.accessed_url;
         result.beforeArchivedUrlSection = beforeArchivedUrlSection(citation);
         if (citation.archived_url) result.archivedUrl = citation.archived_url;
-
         result.all +=
             result.endSection +
             result.beforeAccessedUrlSection +
@@ -139,9 +124,6 @@ export function useCitations() {
             result.beforeArchivedUrlSection +
             result.archivedUrl
         ;
-        console.log(citation)
-        console.log(result)
-        console.log(result.all)
 
         return result;
     };
@@ -171,9 +153,6 @@ export function useCitations() {
         result.locationSection = locationSection(citation, result);
         result.publisherSection = publisherSection(citation, result);
         result.conferenceDateSection = publishedDateSection(citation, result);
-        // if (citation.source.conference_date) {
-        //     result.conferenceDateSection = `, ${citation.source.conference_date}`;
-        // }
         result.citationDetailsSection = citationDetailsSection(citation, result);
 
         result.endSection = endSection(result);
@@ -181,7 +160,6 @@ export function useCitations() {
         if (citation.accessed_url) result.accessedUrl = citation.accessed_url;
         result.beforeArchivedUrlSection = beforeArchivedUrlSection(citation);
         if (citation.archived_url) result.archivedUrl = citation.archived_url;
-
         result.all +=
             result.endSection +
             result.beforeAccessedUrlSection +
@@ -189,9 +167,6 @@ export function useCitations() {
             result.beforeArchivedUrlSection +
             result.archivedUrl
         ;
-        console.log(citation)
-        console.log(result)
-        console.log(result.all)
 
         return result;
     };
@@ -216,9 +191,6 @@ export function useCitations() {
         result.locationSection = locationSection(citation, result);
         result.publisherSection = publisherSection(citation, result);
         result.conferenceDateSection = publishedDateSection(citation, result);
-        // if (citation.source.conference_date) {
-        //     result.conferenceDateSection = `, ${citation.source.conference_date}`;
-        // }
         result.citationDetailsSection = citationDetailsSection(citation, result);
 
         result.endSection = endSection(result);
@@ -226,7 +198,6 @@ export function useCitations() {
         if (citation.accessed_url) result.accessedUrl = citation.accessed_url;
         result.beforeArchivedUrlSection = beforeArchivedUrlSection(citation);
         if (citation.archived_url) result.archivedUrl = citation.archived_url;
-
         result.all +=
             result.endSection +
             result.beforeAccessedUrlSection +
@@ -234,9 +205,6 @@ export function useCitations() {
             result.beforeArchivedUrlSection +
             result.archivedUrl
         ;
-        console.log(citation)
-        console.log(result)
-        console.log(result.all)
 
         return result;
     };
@@ -266,9 +234,7 @@ export function useCitations() {
             result.beforeArchivedUrlSection +
             result.archivedUrl
         ;
-        console.log(citation)
-        console.log(result)
-        console.log(result.all)
+
         return result;
     };
     const getDatasetCitation = (citation) => {
@@ -289,12 +255,12 @@ export function useCitations() {
             result.publisherSection
         ;
         result.citationDetailsSection = citationDetailsSection(citation, result);
+
         result.endSection = endSection(result);
         result.beforeAccessedUrlSection = beforeAccessedUrlSection(citation);
         if (citation.accessed_url) result.accessedUrl = citation.accessed_url;
         result.beforeArchivedUrlSection = beforeArchivedUrlSection(citation);
         if (citation.archived_url) result.archivedUrl = citation.archived_url;
-
         result.all +=
             result.endSection +
             result.beforeAccessedUrlSection +
@@ -302,9 +268,7 @@ export function useCitations() {
             result.beforeArchivedUrlSection +
             result.archivedUrl
         ;
-        console.log(citation)
-        console.log(result)
-        console.log(result.all)
+
         return result;
     };
     const getHandbookCitation = (citation) => {
@@ -322,16 +286,13 @@ export function useCitations() {
         result.locationSection = locationSection(citation, result);
         result.publisherSection = publisherSection(citation, result);
         result.publishedDateSection = publishedDateSection(citation, result);
-        // if (citation.source.published_date) {
-        //     result.publishedDateSection = `, ${citation.source.published_date}`;
-        // }
         result.citationDetailsSection = citationDetailsSection(citation, result);
+
         result.endSection = endSection(result);
         result.beforeAccessedUrlSection = beforeAccessedUrlSection(citation);
         if (citation.accessed_url) result.accessedUrl = citation.accessed_url;
         result.beforeArchivedUrlSection = beforeArchivedUrlSection(citation);
         if (citation.archived_url) result.archivedUrl = citation.archived_url;
-
         result.all +=
             result.endSection +
             result.beforeAccessedUrlSection +
@@ -339,9 +300,7 @@ export function useCitations() {
             result.beforeArchivedUrlSection +
             result.archivedUrl
         ;
-        console.log(citation)
-        console.log(result)
-        console.log(result.all)
+
         return result;
     };
     const getLectureCitation = (citation) => {
@@ -359,15 +318,12 @@ export function useCitations() {
         ;
         result.publisherSection = publisherSection(citation, result);
         result.publishedDateSection = publishedDateSection(citation, result);
-        // if (citation.source.published_date) {
-        //     result.publishedDateSection = `, ${citation.source.published_date}`;
-        // }
+
         result.endSection = endSection(result);
         result.beforeAccessedUrlSection = beforeAccessedUrlSection(citation);
         if (citation.accessed_url) result.accessedUrl = citation.accessed_url;
         result.beforeArchivedUrlSection = beforeArchivedUrlSection(citation);
         if (citation.archived_url) result.archivedUrl = citation.archived_url;
-
         result.all +=
             result.endSection +
             result.beforeAccessedUrlSection +
@@ -375,9 +331,7 @@ export function useCitations() {
             result.beforeArchivedUrlSection +
             result.archivedUrl
         ;
-        console.log(citation)
-        console.log(result)
-        console.log(result.all)
+
         return result;
     };
     const getLegalCitation = (citation) => {
@@ -395,17 +349,13 @@ export function useCitations() {
         result.sourceExtendedSection = sourceExtendedSection(citation, result);
         result.publisherSection = publisherSection(citation, result);
         result.publishedDateSection = publishedDateSection(citation, result);
-        // if (citation.source.published_date) {
-        //     result.publishedDateSection = `, ${citation.source.published_date}`;
-        // }
         result.citationDetailsSection = citationDetailsSection(citation, result);
+
         result.endSection = endSection(result);
         result.all +=
             result.endSection
         ;
-        console.log(citation)
-        console.log(result)
-        console.log(result.all)
+
         return result;
     };
     const getNewsCitation = (citation) => {
@@ -423,17 +373,12 @@ export function useCitations() {
         ;
         result.publisherSection = publisherSection(citation, result);
         result.publishedDateSection = publishedDateSection(citation, result);
-        // if (result.publisherSection) {
-        //     result.publishedDateSection = `, ${citation.source.published_date}`;
-        // } else {
-        //     result.publishedDateSection = ` ${citation.source.published_date}`;
-        // }
+
         result.endSection = endSection(result);
         result.beforeAccessedUrlSection = beforeAccessedUrlSection(citation);
         if (citation.accessed_url) result.accessedUrl = citation.accessed_url;
         result.beforeArchivedUrlSection = beforeArchivedUrlSection(citation);
         if (citation.archived_url) result.archivedUrl = citation.archived_url;
-
         result.all +=
             result.endSection +
             result.beforeAccessedUrlSection +
@@ -441,9 +386,7 @@ export function useCitations() {
             result.beforeArchivedUrlSection +
             result.archivedUrl
         ;
-        console.log(citation)
-        console.log(result)
-        console.log(result.all)
+
         return result;
     };
     const getOnlineVideoCitation = (citation) => {
@@ -462,15 +405,12 @@ export function useCitations() {
         result.locationSection = locationSection(citation, result);
         result.publisherSection = publisherSection(citation, result);
         result.publishedDateSection = publishedDateSection(citation, result);
-        // if (citation.source.published_date) {
-        //     result.publishedDateSection = `, ${citation.source.published_date}`;
-        // }
+
         result.endSection = endSection(result);
         result.beforeAccessedUrlSection = beforeAccessedUrlSection(citation);
         if (citation.accessed_url) result.accessedUrl = citation.accessed_url;
         result.beforeArchivedUrlSection = beforeArchivedUrlSection(citation);
         if (citation.archived_url) result.archivedUrl = citation.archived_url;
-
         result.all +=
             result.endSection +
             result.beforeAccessedUrlSection +
@@ -478,9 +418,7 @@ export function useCitations() {
             result.beforeArchivedUrlSection +
             result.archivedUrl
         ;
-        console.log(citation)
-        console.log(result)
-        console.log(result.all)
+
         return result;
     };
     const getPatentCitation = (citation) => {
@@ -501,15 +439,12 @@ export function useCitations() {
         result.locationSection = locationSection(citation, result);
         result.publisherSection = publisherSection(citation, result);
         result.publishedDateSection = publishedDateSection(citation, result);
-        // if (citation.source.published_date) {
-        //     result.publishedDateSection = `, ${citation.source.published_date}`;
-        // }
+
         result.endSection = endSection(result);
         result.beforeAccessedUrlSection = beforeAccessedUrlSection(citation);
         if (citation.accessed_url) result.accessedUrl = citation.accessed_url;
         result.beforeArchivedUrlSection = beforeArchivedUrlSection(citation);
         if (citation.archived_url) result.archivedUrl = citation.archived_url;
-
         result.all +=
             result.endSection +
             result.beforeAccessedUrlSection +
@@ -517,9 +452,7 @@ export function useCitations() {
             result.beforeArchivedUrlSection +
             result.archivedUrl
         ;
-        console.log(citation)
-        console.log(result)
-        console.log(result.all)
+
         return result;
     };
     const getPeriodicalCitation = (citation) => {
@@ -541,16 +474,13 @@ export function useCitations() {
         result.sourceExtendedSection = sourceExtendedSection(citation, result);
         result.publisherSection = publisherSection(citation, result);
         result.publishedDateSection = publishedDateSection(citation, result);
-        // if (citation.source.published_date) {
-        //     result.publishedDateSection = `, ${citation.source.published_date}`;
-        // }
         result.citationDetailsSection = citationDetailsSection(citation, result);
+
         result.endSection = endSection(result);
         result.beforeAccessedUrlSection = beforeAccessedUrlSection(citation);
         if (citation.accessed_url) result.accessedUrl = citation.accessed_url;
         result.beforeArchivedUrlSection = beforeArchivedUrlSection(citation);
         if (citation.archived_url) result.archivedUrl = citation.archived_url;
-
         result.all +=
             result.endSection +
             result.beforeAccessedUrlSection +
@@ -558,9 +488,7 @@ export function useCitations() {
             result.beforeArchivedUrlSection +
             result.archivedUrl
         ;
-        console.log(citation)
-        console.log(result)
-        console.log(result.all)
+
         return result;
     };
     const getReportCitation = (citation) => {
@@ -589,12 +517,12 @@ export function useCitations() {
         result.publisherSection = publisherSection(citation, result);
         result.publishedDateSection = publishedDateSection(citation, result);
         result.citationDetailsSection = citationDetailsSection(citation, result);
+
         result.endSection = endSection(result);
         result.beforeAccessedUrlSection = beforeAccessedUrlSection(citation);
         if (citation.accessed_url) result.accessedUrl = citation.accessed_url;
         result.beforeArchivedUrlSection = beforeArchivedUrlSection(citation);
         if (citation.archived_url) result.archivedUrl = citation.archived_url;
-
         result.all +=
             result.endSection +
             result.beforeAccessedUrlSection +
@@ -602,9 +530,7 @@ export function useCitations() {
             result.beforeArchivedUrlSection +
             result.archivedUrl
         ;
-        console.log(citation)
-        console.log(result)
-        console.log(result.all)
+
         return result;
     };
     const getSoftwareCitation = (citation) => {
@@ -620,12 +546,12 @@ export function useCitations() {
         ;
         result.publisherSection = publisherSection(citation, result);
         result.publishedDateSection = publishedDateSection(citation, result);
+
         result.endSection = endSection(result);
         result.beforeAccessedUrlSection = beforeAccessedUrlSection(citation);
         if (citation.accessed_url) result.accessedUrl = citation.accessed_url;
         result.beforeArchivedUrlSection = beforeArchivedUrlSection(citation);
         if (citation.archived_url) result.archivedUrl = citation.archived_url;
-
         result.all +=
             result.endSection +
             result.beforeAccessedUrlSection +
@@ -633,9 +559,7 @@ export function useCitations() {
             result.beforeArchivedUrlSection +
             result.archivedUrl
         ;
-        console.log(citation)
-        console.log(result)
-        console.log(result.all)
+
         return result;
     };
     const getStandardCitation = (citation) => {
@@ -653,12 +577,12 @@ export function useCitations() {
         result.locationSection = locationSection(citation, result);
         result.publisherSection = publisherSection(citation, result);
         result.publishedDateSection = publishedDateSection(citation, result);
+
         result.endSection = endSection(result);
         result.beforeAccessedUrlSection = beforeAccessedUrlSection(citation);
         if (citation.accessed_url) result.accessedUrl = citation.accessed_url;
         result.beforeArchivedUrlSection = beforeArchivedUrlSection(citation);
         if (citation.archived_url) result.archivedUrl = citation.archived_url;
-
         result.all +=
             result.endSection +
             result.beforeAccessedUrlSection +
@@ -666,9 +590,7 @@ export function useCitations() {
             result.beforeArchivedUrlSection +
             result.archivedUrl
         ;
-        console.log(citation)
-        console.log(result)
-        console.log(result.all)
+
         return result;
     };
     const getThesisCitation = (citation) => {
@@ -687,12 +609,12 @@ export function useCitations() {
         result.publisherSection = publisherSection(citation, result);
         result.publishedDateSection = publishedDateSection(citation, result);
         result.citationDetailsSection = citationDetailsSection(citation, result);
+
         result.endSection = endSection(result);
         result.beforeAccessedUrlSection = beforeAccessedUrlSection(citation);
         if (citation.accessed_url) result.accessedUrl = citation.accessed_url;
         result.beforeArchivedUrlSection = beforeArchivedUrlSection(citation);
         if (citation.archived_url) result.archivedUrl = citation.archived_url;
-
         result.all +=
             result.endSection +
             result.beforeAccessedUrlSection +
@@ -700,9 +622,7 @@ export function useCitations() {
             result.beforeArchivedUrlSection +
             result.archivedUrl
         ;
-        console.log(citation)
-        console.log(result)
-        console.log(result.all)
+
         return result;
     };
     const getGovtDocCitation = (citation) => {
@@ -719,12 +639,12 @@ export function useCitations() {
             result.publishedDateSection +
             result.sourceSection
         ;
+
         result.endSection = endSection(result);
         result.beforeAccessedUrlSection = beforeAccessedUrlSection(citation);
         if (citation.accessed_url) result.accessedUrl = citation.accessed_url;
         result.beforeArchivedUrlSection = beforeArchivedUrlSection(citation);
         if (citation.archived_url) result.archivedUrl = citation.archived_url;
-
         result.all +=
             result.endSection +
             result.beforeAccessedUrlSection +
@@ -732,9 +652,7 @@ export function useCitations() {
             result.beforeArchivedUrlSection +
             result.archivedUrl
         ;
-        console.log(citation)
-        console.log(result)
-        console.log(result.all)
+
         return result;
     };
     const getUnpublishedCitation = (citation) => {
@@ -772,32 +690,15 @@ export function useCitations() {
             }
         }
         result.all += result.journalSection;
-
         result.sourceExtendedSection = sourceExtendedSection(citation, result);
         result.publishedDateSection = publishedDateSection(citation, result);
-        // lastCharacter = result.all.slice(-1);
-        // if (citation.source.published_date) {
-        //     if (lastCharacter === '"') {
-        //         result.publishedDateSection = ` ${citation.source.published_date}`;
-        //     } else {
-        //         result.publishedDateSection = `, ${citation.source.published_date}`;
-        //     }
-        // }
-        // result.all += result.publishedDateSection;
         result.citationDetailsSection = citationDetailsSection(citation, result);
-        // const paperNumberSection = addCitationSection(citation.source.paper_number, "paperNumber", result);
-        // result.citationDetailsSection += paperNumberSection;
-        // result.all += paperNumberSection;
-        // const arxivNumberSection = addCitationSection(citation.source.arxiv_number, "arxivNumber", result);
-        // result.citationDetailsSection += arxivNumberSection;
-        // result.all += arxivNumberSection;
 
         result.endSection = endSection(result);
         result.beforeAccessedUrlSection = beforeAccessedUrlSection(citation);
         if (citation.accessed_url) result.accessedUrl = citation.accessed_url;
         result.beforeArchivedUrlSection = beforeArchivedUrlSection(citation);
         if (citation.archived_url) result.archivedUrl = citation.archived_url;
-
         result.all +=
             result.endSection +
             result.beforeAccessedUrlSection +
@@ -805,9 +706,7 @@ export function useCitations() {
             result.beforeArchivedUrlSection +
             result.archivedUrl
         ;
-        console.log(citation)
-        console.log(result)
-        console.log(result.all)
+
         return result;
     };
     const getWebsiteCitation = (citation) => {
@@ -832,12 +731,12 @@ export function useCitations() {
             result.beforeSourceSection +
             result.sourceSection
         ;
+
         result.endSection = endSection(result);
         result.beforeAccessedUrlSection = beforeAccessedUrlSection(citation);
         if (citation.accessed_url) result.accessedUrl = citation.accessed_url;
         result.beforeArchivedUrlSection = beforeArchivedUrlSection(citation);
         if (citation.archived_url) result.archivedUrl = citation.archived_url;
-
         result.all +=
             result.endSection +
             result.beforeAccessedUrlSection +
@@ -845,9 +744,7 @@ export function useCitations() {
             result.beforeArchivedUrlSection +
             result.archivedUrl
         ;
-        console.log(citation)
-        console.log(result)
-        console.log(result.all)
+
         return result;
     };
     const addCitationSection = (attribute, attributeType, result) => {
