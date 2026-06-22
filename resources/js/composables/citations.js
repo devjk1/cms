@@ -891,72 +891,30 @@ export function useCitations() {
     const sourceExtendedSection = (citation, result) => {
         let res = "";
         res += addCitationSection(citation.source.series_title, "series_title", result);
-        // if (citation.source.series_title) {
-        //     res += ` (${citation.source.series_title})`;
-        // }
         res += addCitationSection(citation.source.series, "series", result);
-        // if (citation.source.series) {
-        //     res += `, ${citation.source.series}${rankNumber(citation.source.series)} Series`;
-        // }
         res += addCitationSection(citation.source.volume_title, "volume_title", result);
-        // if (citation.source.volume_title) {
-        //     res += `, ${citation.source.volume_title}`;
-        // }
         res += addCitationSection(citation.source.volume, "volume", result);
-        // if (citation.source.volume) {
-        //     res += `, vol. ${citation.source.volume}`;
-        // }
         if (citation.source.conference) {
             res += addCitationSection(citation.source.conference.volume, "volume", result);
             res += addCitationSection(citation.source.conference.issue_number, "issue_number", result);
         }
-        // if (citation.source.conference && citation.source.conference.volume) {
-        //     res += `, vol. ${citation.source.conference.volume}`;
-        // }
         if (citation.source.journal) {
             res += addCitationSection(citation.source.journal.volume, "volume", result);
             res += addCitationSection(citation.source.journal.issue_number, "issue_number", result);
         }
-        // if (citation.source.journal && citation.source.journal.volume) {
-        //     res += `, vol. ${citation.source.journal.volume}`;
-        // }
-        // if (citation.source.conference && citation.source.conference.issue_number) {
-        //     res += `, no. ${citation.source.conference.issue_number}`;
-        // }
-        // if (citation.source.journal && citation.source.journal.issue_number) {
-        //     res += `, no. ${citation.source.journal.issue_number}`;
-        // }
         res += addCitationSection(citation.source.patent_number, "patent_number", result);
-        // if (citation.source.patent_number) {
-        //     res += ` ${citation.source.patent_number}`;
-        // }
         res += addCitationSection(citation.standard_number, "standard_number", result);
-        // if (citation.standard_number) {
-        //     res += `, ${citation.standard_number}`;
-        // }
         res += editorSection(citation.source.editors, result);
         res += addCitationSection(citation.source.edition, "edition", result);
         citation.source.sourceStatuses.forEach((sourceStatus) => {
             if (sourceStatus.id === submittedForPublicationSourceStatusId) {
                 res += addCitationSection("submitted for publication", "submitted_for_publication", result);
-                // citation.source.journal && citation.source.journal.name
-                //     ? result += `, submitted for publication`
-                //     : result += ` submitted for publication`;
             } else if (sourceStatus.id === toBePublishedSourceStatusId) {
                 res += addCitationSection("to be published", "to_be_published", result);
-                // citation.source.journal && citation.source.journal.name
-                //     ? result += `, to be published`
-                //     : result += ` to be published`;
             } else if (sourceStatus.id === earlyAccessSourceStatusId) {
                 res += addCitationSection("early access", "early_access", result);
-                // citation.source.journal && citation.source.journal.name
-                //     ? result += `, early access`
-                //     : result += ` early access`;
             }
         });
-        // if (citation.source.edition) {
-        //     res += `, ${citation.source.edition}${rankNumber(citation.source.edition)} ed.`;
-        // }
         return res;
     };
     const thesisSection = (citation, result) => {
@@ -985,9 +943,6 @@ export function useCitations() {
             } else {
                 res += `, `;
             }
-            // [reportSourceTypeId].includes(citation.source.sourceType.id)
-            //     ? res += " "
-            //     : res += ", ";
             if (citation.source.location.city) {
                 res += `${citation.source.location.city.name}, `;
             }
@@ -1015,14 +970,6 @@ export function useCitations() {
             }
             result.all += res;
             return res;
-            // if (citation.source.location) {
-            //     res += `: `;
-            // } else if ([newsSourceTypeId, reportSourceTypeId].includes(citation.source.sourceType.id)) {
-            //     res += " ";
-            // } else {
-            //     res += `, `;
-            // }
-            // res += `${citation.source.publisher.name}`;
         }
         return "";
     };
@@ -1037,15 +984,6 @@ export function useCitations() {
             }
             result.all += res;
             return res;
-            // if ([reportSourceTypeId].includes(citation.source.sourceType.id)) {
-            //     if (!citation.source.location && !citation.source.publisher) {
-            //         res += ` ${citation.source.published_date}`;
-            //     } else {
-            //         res += `, ${citation.source.published_date}`
-            //     }
-            // } else {
-            //     res += `, ${citation.source.published_date}`
-            // }
         }
         return "";
     };
@@ -1053,11 +991,6 @@ export function useCitations() {
         let res = "";
         if (citation.source.language) {
             res += ` (in ${citation.source.language})`;
-            // if (citation.source.sourceType.id === bookSourceTypeId) {
-            //     res += ` (in ${citation.source.language})`;
-            // } else {
-            //     res += ` (in ${citation.source.language}),`;
-            // }
         }
         result.all += res;
         return res;
@@ -1065,49 +998,16 @@ export function useCitations() {
     const citationDetailsSection = (citation, result) => {
         let res = "";
         res += addCitationSection(citation.opener, "opener", result);
-        // if (citation.opener) {
-        //     result += `, ${citation.opener}`;
-        // }
         res += addCitationSection(citation.chapter, "chapter", result);
-        // if (citation.chapter) {
-        //     result += `, ch. ${citation.chapter}`;
-        // }
         res += addCitationSection(citation.section, "section", result);
-        // if (citation.section) {
-        //     result += `, sec. ${citation.section}`;
-        // }
         res += addCitationSection(citation.pp, "pp", result);
-        // if (citation.pp) {
-        //     result += `, pp. ${citation.pp}`;
-        // }
         res += addCitationSection(citation.source.article_number, "article_number", result);
-        // if (citation.source.article_number) {
-        //     result += `, Art. no. ${citation.source.article_number}`;
-        // }
         res += addCitationSection(citation.source.report_number, "report_number", result);
-        // if (citation.source.report_number) {
-        //     result += `, ${citation.source.report_number}`;
-        // }
         res += addCitationSection(citation.closer, "closer", result);
-        // if (citation.closer) {
-        //     result += ` ${citation.closer}`;
-        // }
-        // if (citation.source.doi) {
-        //     result += `, doi: ${citation.source.doi}`;
-        // }
         res += addCitationSection(citation.source.doi, "doi", result);
         res += addCitationSection(citation.source.paper_number, "paper_number", result);
-        // if (citation.source.paper_number) {
-        //     result += `, ${citation.source.paper_number}`;
-        // }
         res += addCitationSection(citation.source.arxiv_number, "arxiv_number", result);
-        // if (citation.source.arxiv_number) {
-        //     result += `, arXiv: ${citation.source.arxiv_number}`;
-        // }
         res += addCitationSection(citation.source.translator, "translator", result);
-        // if (citation.source.translator) {
-        //     result += ` (Trans.: ${citation.source.translator})`;
-        // }
         return res;
     };
     const beforeAccessedUrlSection = (citation) => {
@@ -1133,7 +1033,6 @@ export function useCitations() {
         return result;
     };
     const endSection = (result) => {
-        // source type checks and previous parts checks (publisher, location, etc)
         const lastTwoCharacters = result.all.slice(-2);
         if (lastTwoCharacters === ',"') {
             // if citation ends in ," replace with ."
@@ -1145,14 +1044,9 @@ export function useCitations() {
         if (lastCharacter === ".") {
             return "";
         }
-        // if (lastCharacter === '"') {
-        //     return "";
-        // }
         return ".";
     };
 
-    // some sections maybe not only have one solution like author/editorSection
-    // check other sections for punctuation between sections e.g. citation.authorSection, citation.sourceSection, etc.
     return {
         getCitation,
     };
