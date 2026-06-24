@@ -41,6 +41,7 @@ class Source extends Model
     {
         return $this->belongsToMany(Author::class)
             ->withPivot(['position'])
+            ->orderByPivot('position')
             ->withTimestamps();
     }
 
@@ -48,6 +49,7 @@ class Source extends Model
     {
         return $this->belongsToMany(Editor::class)
             ->withPivot(['position'])
+            ->orderByPivot('position')
             ->withTimestamps();
     }
 
