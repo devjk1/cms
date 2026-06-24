@@ -162,13 +162,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -282,13 +275,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -394,13 +380,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -514,13 +493,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -634,13 +606,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -754,13 +719,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -866,13 +824,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -979,13 +930,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -1091,13 +1035,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -1203,13 +1140,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -1324,13 +1254,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -1436,13 +1359,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -1572,13 +1488,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -1684,13 +1593,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -1797,13 +1699,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -1909,13 +1804,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -2038,13 +1926,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -2158,13 +2039,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -2279,13 +2153,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -2380,9 +2247,9 @@ class PageSeeder extends Seeder
                     "location_city_id" => null,
                     "location_state_id" => null,
                     "location_country_id" => null,
-                    "location_city" => null,
+                    "location_city" => "Noordwijk",
                     "location_state" => null,
-                    "location_country" => null,
+                    "location_country" => "The Netherlands",
                     "accessed_date" => null,
                     "accessed_url" => null,
                     "archived_url" => null,
@@ -2392,13 +2259,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => "Oct. 5–8, 2010",
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => "Noordwijk",
-                    "conference_state" => null,
-                    "conference_country" => "The Netherlands",
                     "authors" => [
                         [
                             "id" => null,
@@ -2516,9 +2376,9 @@ class PageSeeder extends Seeder
                     "location_city_id" => null,
                     "location_state_id" => null,
                     "location_country_id" => null,
-                    "location_city" => null,
-                    "location_state" => null,
-                    "location_country" => null,
+                    "location_city" => "Chicago",
+                    "location_state" => "IL",
+                    "location_country" => "USA",
                     "accessed_date" => null,
                     "accessed_url" => null,
                     "archived_url" => null,
@@ -2528,13 +2388,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => "Nov. 9–12, 1989",
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => "Chicago",
-                    "conference_state" => "IL",
-                    "conference_country" => "USA",
                     "authors" => [
                         [
                             "id" => null,
@@ -2628,9 +2481,9 @@ class PageSeeder extends Seeder
                     "location_city_id" => null,
                     "location_state_id" => null,
                     "location_country_id" => null,
-                    "location_city" => null,
-                    "location_state" => null,
-                    "location_country" => null,
+                    "location_city" => "Dallas",
+                    "location_state" => "TX",
+                    "location_country" => "USA",
                     "accessed_date" => null,
                     "accessed_url" => null,
                     "archived_url" => null,
@@ -2640,13 +2493,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => "Jun. 22–27, 1990",
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => "Dallas",
-                    "conference_state" => "TX",
-                    "conference_country" => "USA",
                     "authors" => [
                         [
                             "id" => null,
@@ -2748,9 +2594,9 @@ class PageSeeder extends Seeder
                     "location_city_id" => null,
                     "location_state_id" => null,
                     "location_country_id" => null,
-                    "location_city" => null,
-                    "location_state" => null,
-                    "location_country" => null,
+                    "location_city" => "Los Angeles",
+                    "location_state" => "CA",
+                    "location_country" => "USA",
                     "accessed_date" => null,
                     "accessed_url" => null,
                     "archived_url" => null,
@@ -2760,13 +2606,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => "Jul. 12–17, 1990",
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => "Los Angeles",
-                    "conference_state" => "CA",
-                    "conference_country" => "USA",
                     "authors" => [
                         [
                             "id" => null,
@@ -2881,13 +2720,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => "Jul. 2006",
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -3001,13 +2833,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -3101,9 +2926,9 @@ class PageSeeder extends Seeder
                     "location_city_id" => null,
                     "location_state_id" => null,
                     "location_country_id" => null,
-                    "location_city" => null,
-                    "location_state" => null,
-                    "location_country" => null,
+                    "location_city" => "New York",
+                    "location_state" => "NY",
+                    "location_country" => "USA",
                     "accessed_date" => null,
                     "accessed_url" => null,
                     "archived_url" => null,
@@ -3113,13 +2938,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => "1994",
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => "New York",
-                    "conference_state" => "NY",
-                    "conference_country" => "USA",
                     "authors" => [
                         [
                             "id" => null,
@@ -3225,13 +3043,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -3325,9 +3136,9 @@ class PageSeeder extends Seeder
                     "location_city_id" => null,
                     "location_state_id" => null,
                     "location_country_id" => null,
-                    "location_city" => null,
-                    "location_state" => null,
-                    "location_country" => null,
+                    "location_city" => "Washington",
+                    "location_state" => "DC",
+                    "location_country" => "USA",
                     "accessed_date" => null,
                     "accessed_url" => null,
                     "archived_url" => null,
@@ -3337,13 +3148,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => "29",
                     "conference_issue_number" => null,
                     "conference_date" => "1991",
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => "Washington",
-                    "conference_state" => "DC",
-                    "conference_country" => "USA",
                     "authors" => [
                         [
                             "id" => null,
@@ -3457,13 +3261,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -3569,13 +3366,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => "2",
                     "conference_issue_number" => "8",
                     "conference_date" => "1993",
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -3682,13 +3472,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => "2006",
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -3794,13 +3577,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => "Jul. 2012",
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -3931,13 +3707,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => "2007",
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -4059,13 +3828,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => "Sep. 2003",
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -4184,9 +3946,9 @@ class PageSeeder extends Seeder
                     "location_city_id" => null,
                     "location_state_id" => null,
                     "location_country_id" => null,
-                    "location_city" => null,
-                    "location_state" => null,
-                    "location_country" => null,
+                    "location_city" => "Tuskegee",
+                    "location_state" => "AL",
+                    "location_country" => "USA",
                     "accessed_date" => null,
                     "accessed_url" => null,
                     "archived_url" => null,
@@ -4196,13 +3958,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => "Mar. 20–22, 2005",
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => "Tuskegee",
-                    "conference_state" => "AL",
-                    "conference_country" => "USA",
                     "authors" => [
                         [
                             "id" => null,
@@ -4328,9 +4083,9 @@ class PageSeeder extends Seeder
                     "location_city_id" => null,
                     "location_state_id" => null,
                     "location_country_id" => null,
-                    "location_city" => null,
+                    "location_city" => "Hiroshima",
                     "location_state" => null,
-                    "location_country" => null,
+                    "location_country" => "Japan",
                     "accessed_date" => null,
                     "accessed_url" => null,
                     "archived_url" => null,
@@ -4340,13 +4095,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => "2013",
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => "Hiroshima",
-                    "conference_state" => null,
-                    "conference_country" => "Japan",
                     "authors" => [
                         [
                             "id" => null,
@@ -4449,9 +4197,9 @@ class PageSeeder extends Seeder
                     "location_city_id" => null,
                     "location_state_id" => null,
                     "location_country_id" => null,
-                    "location_city" => null,
-                    "location_state" => null,
-                    "location_country" => null,
+                    "location_city" => "Framingham",
+                    "location_state" => "MA",
+                    "location_country" => "USA",
                     "accessed_date" => null,
                     "accessed_url" => "http://www.process.com/Intranets/wp2.htp",
                     "archived_url" => "https://web.archive.org/web/20260127031633/https://www.process.com/archive/intranet_wp2.html",
@@ -4461,13 +4209,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => "Framingham",
-                    "conference_state" => "MA",
-                    "conference_country" => "USA",
                     "authors" => [
                         [
                             "id" => null,
@@ -4561,9 +4302,9 @@ class PageSeeder extends Seeder
                     "location_city_id" => null,
                     "location_state_id" => null,
                     "location_country_id" => null,
-                    "location_city" => null,
+                    "location_city" => "Griffith",
                     "location_state" => null,
-                    "location_country" => null,
+                    "location_country" => "Australia",
                     "accessed_date" => null,
                     "accessed_url" => "http://www.fyhe.com.au/past_papers/2006/Papers/Taylor.pdf",
                     "archived_url" => null,
@@ -4573,13 +4314,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => "Nov. 2006",
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => "Griffith",
-                    "conference_state" => null,
-                    "conference_country" => "Australia",
                     "authors" => [
                         [
                             "id" => null,
@@ -4685,13 +4419,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => "2009",
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -4822,13 +4549,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => "Jun. 2–6, 2003",
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -4922,9 +4642,9 @@ class PageSeeder extends Seeder
                     "location_city_id" => null,
                     "location_state_id" => null,
                     "location_country_id" => null,
-                    "location_city" => null,
+                    "location_city" => "London",
                     "location_state" => null,
-                    "location_country" => null,
+                    "location_country" => "U.K.",
                     "accessed_date" => null,
                     "accessed_url" => "https://feup.libguides.com/ieee/comunicacoes",
                     "archived_url" => null,
@@ -4934,13 +4654,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => "Oct. 2014",
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => "London",
-                    "conference_state" => null,
-                    "conference_country" => "U.K.",
                     "authors" => [
                         [
                             "id" => null,
@@ -5046,7 +4759,7 @@ class PageSeeder extends Seeder
                     "status_is_private_communication" => false,
                     "source_type_id" => $course->id,
                     "source_type" => null,
-                    "source_title" => "Information literacy and communication",
+                    "source_title" => "Information literacy and communication. (2012)",
                     "source_volume" => null,
                     "source_volume_title" => null,
                     "source_series" => null,
@@ -5070,7 +4783,7 @@ class PageSeeder extends Seeder
                     "journal_issue_number" => null,
                     "publisher_id" => null,
                     "publisher" => "Argosy University Online",
-                    "published_date" => "2012",
+                    "published_date" => null,
                     "location_id" => null,
                     "location_city_id" => null,
                     "location_state_id" => null,
@@ -5087,13 +4800,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -5199,13 +4905,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -5312,13 +5011,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -5440,13 +5132,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -5552,13 +5237,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -5664,13 +5342,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -5777,13 +5448,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -5889,13 +5553,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -6001,13 +5658,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -6114,13 +5764,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -6226,13 +5869,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -6338,13 +5974,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -6451,13 +6080,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -6563,13 +6185,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -6675,13 +6290,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -6787,13 +6395,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -6899,13 +6500,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -7011,13 +6605,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -7123,13 +6710,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -7236,13 +6816,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -7348,13 +6921,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -7460,13 +7026,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -7572,13 +7131,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -7685,13 +7237,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -7797,13 +7342,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -7910,13 +7448,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -8022,13 +7553,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -8142,13 +7666,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -8262,13 +7779,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -8414,13 +7924,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -8526,13 +8029,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -8638,13 +8134,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -8751,13 +8240,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -8871,13 +8353,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -9023,13 +8498,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -9167,13 +8635,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -9287,13 +8748,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -9431,13 +8885,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -9583,13 +9030,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -9703,13 +9143,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -9815,13 +9248,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -9927,13 +9353,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -10039,13 +9458,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -10151,13 +9563,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -10279,13 +9684,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -10391,13 +9789,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -10503,13 +9894,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -10655,13 +10039,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -10807,13 +10184,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -10959,13 +10329,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -11071,13 +10434,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -11184,13 +10540,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -11336,13 +10685,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -11473,13 +10815,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -11602,13 +10937,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -11730,13 +11058,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -11842,13 +11163,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -11955,13 +11269,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -12083,13 +11390,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -12203,13 +11503,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -12323,13 +11616,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -12443,13 +11729,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -12572,13 +11851,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -12681,8 +11953,8 @@ class PageSeeder extends Seeder
                     "location_state_id" => null,
                     "location_country_id" => null,
                     "location_city" => "Kirchhain",
-                    "location_state" => "Germany",
-                    "location_country" => null,
+                    "location_state" => null,
+                    "location_country" => "Germany",
                     "accessed_date" => "Jun. 5, 2014",
                     "accessed_url" => "http://www.lytera.de/Terahertz_THz_Spectroscopy.php?id=home",
                     "archived_url" => null,
@@ -12692,13 +11964,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -12804,13 +12069,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -12916,13 +12174,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -13028,13 +12279,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -13140,13 +12384,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -13252,13 +12489,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -13364,13 +12594,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -13501,13 +12724,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -13613,13 +12829,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -13765,13 +12974,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -13878,13 +13080,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -13990,13 +13185,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -14102,13 +13290,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -14214,13 +13395,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -14327,13 +13501,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -14439,13 +13606,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -14551,13 +13711,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -14663,13 +13816,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -14775,13 +13921,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -14887,13 +14026,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -14999,13 +14131,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -15112,13 +14237,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -15225,13 +14343,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -15337,13 +14448,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -15449,13 +14553,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -15561,13 +14658,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,
@@ -15698,13 +14788,6 @@ class PageSeeder extends Seeder
                     "conference_volume" => null,
                     "conference_issue_number" => null,
                     "conference_date" => null,
-                    "conference_location_id" => null,
-                    "conference_city_id" => null,
-                    "conference_state_id" => null,
-                    "conference_country_id" => null,
-                    "conference_city" => null,
-                    "conference_state" => null,
-                    "conference_country" => null,
                     "authors" => [
                         [
                             "id" => null,

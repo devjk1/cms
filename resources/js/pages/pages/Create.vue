@@ -2232,6 +2232,7 @@ const togglePreview = () => {
                                 courseSourceTypeId,
                                 handbookSourceTypeId,
                                 onlineVideoSourceTypeId,
+                                reportSourceTypeId,
                                 standardSourceTypeId,
                                 thesisSourceTypeId,
                             ].includes(citation.source_type_id)
@@ -2257,6 +2258,7 @@ const togglePreview = () => {
                                 courseSourceTypeId,
                                 handbookSourceTypeId,
                                 onlineVideoSourceTypeId,
+                                reportSourceTypeId,
                                 standardSourceTypeId,
                                 thesisSourceTypeId,
                             ].includes(citation.source_type_id)
@@ -2277,6 +2279,7 @@ const togglePreview = () => {
                                 courseSourceTypeId,
                                 handbookSourceTypeId,
                                 onlineVideoSourceTypeId,
+                                reportSourceTypeId,
                                 standardSourceTypeId,
                                 thesisSourceTypeId,
                             ].includes(citation.source_type_id)
@@ -2297,6 +2300,7 @@ const togglePreview = () => {
                                 courseSourceTypeId,
                                 handbookSourceTypeId,
                                 onlineVideoSourceTypeId,
+                                reportSourceTypeId,
                                 standardSourceTypeId,
                                 thesisSourceTypeId,
                             ].includes(citation.source_type_id)
@@ -2321,6 +2325,7 @@ const togglePreview = () => {
                                 courseSourceTypeId,
                                 handbookSourceTypeId,
                                 onlineVideoSourceTypeId,
+                                reportSourceTypeId,
                                 standardSourceTypeId,
                                 thesisSourceTypeId,
                             ].includes(citation.source_type_id)
@@ -2345,6 +2350,7 @@ const togglePreview = () => {
                                 courseSourceTypeId,
                                 handbookSourceTypeId,
                                 onlineVideoSourceTypeId,
+                                reportSourceTypeId,
                                 standardSourceTypeId,
                                 thesisSourceTypeId,
                             ].includes(citation.source_type_id)
@@ -2369,6 +2375,7 @@ const togglePreview = () => {
                                 courseSourceTypeId,
                                 handbookSourceTypeId,
                                 onlineVideoSourceTypeId,
+                                reportSourceTypeId,
                                 standardSourceTypeId,
                                 thesisSourceTypeId,
                             ].includes(citation.source_type_id)
@@ -2386,6 +2393,7 @@ const togglePreview = () => {
                                 courseSourceTypeId,
                                 handbookSourceTypeId,
                                 onlineVideoSourceTypeId,
+                                reportSourceTypeId,
                                 standardSourceTypeId,
                                 thesisSourceTypeId,
                             ].includes(citation.source_type_id)
@@ -2403,6 +2411,7 @@ const togglePreview = () => {
                                 courseSourceTypeId,
                                 handbookSourceTypeId,
                                 onlineVideoSourceTypeId,
+                                reportSourceTypeId,
                                 standardSourceTypeId,
                                 thesisSourceTypeId,
                             ].includes(citation.source_type_id)
