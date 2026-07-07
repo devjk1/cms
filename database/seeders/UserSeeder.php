@@ -14,12 +14,12 @@ class UserSeeder extends Seeder
      */
     public function run(): void
     {
-        $super_admin = User::create([
-            'name' => config('auth.admin.name'),
-            'email' => config('auth.admin.email'),
-            'password' => Hash::make(config('auth.admin.password')),
-        ]);
-        $super_admin->assignRole('Super Admin');
+//        $super_admin = User::create([
+//            'name' => config('auth.admin.name'),
+//            'email' => config('auth.admin.email'),
+//            'password' => Hash::make(config('auth.admin.password')),
+//        ]);
+//        $super_admin->assignRole('Super Admin');
 
 //        $admin = User::create([
 //            'name' => 'Admin',
