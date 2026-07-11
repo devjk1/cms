@@ -1,0 +1,22 @@
+<?php
+
+namespace Database\Seeders;
+
+use Illuminate\Database\Console\Seeds\WithoutModelEvents;
+use Illuminate\Database\Seeder;
+
+class InstallSeeder extends Seeder
+{
+    /**
+     * Run the database seeds.
+     */
+    public function run(): void
+    {
+        $this->call([
+            PermissionSeeder::class,
+            PartTypeSeeder::class,
+            SourceTypeSeeder::class,
+            SourceStatusSeeder::class,
+        ]);
+    }
+}
