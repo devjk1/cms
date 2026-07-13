@@ -39,16 +39,9 @@ task('cms:provision:update_node', function () {
     run("curl -fsSL https://deb.nodesource.com/setup_24.x | sudo -E bash -");
 });
 
-desc('Migrate and seed database for a new website without admin user.');
-task('cms:migrate', artisan('install:migrate'));
-
-task('cms:deploy:npm_build', function () {
-    cd('{{release_path}}');
-    run('npm ci');
-    run('npm run build');
-})
-    ->verbose();
-
+//desc('Migrate and seed database for a new website without admin user.');
+//task('cms:migrate', artisan('install:migrate'));
+desc('Add swap space for low RAM VPS');
 task('cms:add_swapfile', function () {
     set('remote_user', get('provision_user'));
 
@@ -64,18 +57,39 @@ task('cms:add_swapfile', function () {
     run('echo vm.vfs_cache_pressure=50 | tee -a /etc/sysctl.conf', env: ['DEBIAN_FRONTEND' => 'noninteractive']);
 });
 
-task('deploycms', [
-    'deploy:prepare',
-    'deploy:vendors',
-    'cms:deploy:npm_build',
-    'artisan:storage:link',
+task('cms:permission_seed', artisan('permission:seed'));
+task('cms:install_seed', artisan('install:seed'));
+
+desc('Installation and seeding.  Run once instead of vendor/bin/dep deploy.');
+task('installcms', [
+    'deploy',
     'artisan:key:generate',
-    'artisan:optimize',
-    'cms:migrate',
-    'deploy:publish',
-    'artisan:reload',
+    'cms:permission_seed',
+    'cms:install_seed',
 ]);
+
+desc('Importing site from csv and seeding.  Run once instead of vendor/bin/dep deploy.');
+task('importcms', [
+    'deploy',
+    'artisan:key:generate',
+    'cms:permission_seed',
+]);
+
+//task('deploycms', [
+//    'deploy:prepare',
+//    'deploy:vendors',
+//    'npm:install',
+//    'npm:build',
+//    'artisan:storage:link',
+//    'artisan:key:generate',
+//    'artisan:optimize',
+//    'cms:migrate',
+//    'deploy:publish',
+//    'artisan:reload',
+//]);
 
 before('provision:update', 'cms:provision:update_node');
 after('provision', 'cms:add_swapfile');
+after('deploy', 'npm:install');
+after('npm:install', 'npm:build');
 after('deploy:failed', 'deploy:unlock');
