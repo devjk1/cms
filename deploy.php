@@ -61,17 +61,35 @@ task('installcms', [
     'cms:permission_seed',
     'cms:install_seed',
 ]);
+task('ask:installcms', function () {
+    if (!askConfirmation("Are you sure you want to run 'installcms'?  This command should only be run once.")) {
+        throw error("Aborting 'installcms'");
+    }
+});
 desc('Importing site from csv and seeding.  Run once instead of vendor/bin/dep deploy.');
 task('importcms', [
     'deploy',
     'artisan:key:generate',
     'cms:permission_seed',
 ]);
+task('ask:importcms', function () {
+    if (!askConfirmation("Are you sure you want to run 'importcms'?  This command should only be run once.")) {
+        throw error("Aborting 'importcms'");
+    }
+});
+task('ask:provision', function () {
+    if (!askConfirmation("Are you sure you want to run 'provision'?  This command should only be run once.")) {
+        throw error("Aborting 'provision'");
+    }
+});
 
+before('provision', 'ask:provision');
 before('provision:update', 'cms:provision:update_node');
 after('provision', 'cms:add_swapfile');
 
 after('deploy', 'npm:install');
 after('npm:install', 'npm:build');
 
+before('installcms', 'ask:installcms');
+before('importcms', 'ask:importcms');
 after('deploy:failed', 'deploy:unlock');
