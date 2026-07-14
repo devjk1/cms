@@ -26,13 +26,16 @@ class InstallSeedCommand extends Command
     public function handle(): void
     {
         $this->call('db:seed', [
-            '--class'  => 'PartTypeSeeder',
+            '--force' => true,
+            '--class' => 'PartTypeSeeder',
         ]);
         $this->call('db:seed', [
-            '--class'  => 'SourceTypeSeeder',
+            '--force' => true,
+            '--class' => 'SourceTypeSeeder',
         ]);
         $this->call('db:seed', [
-            '--class'  => 'SourceStatusSeeder',
+            '--force' => true,
+            '--class' => 'SourceStatusSeeder',
         ]);
     }
 }

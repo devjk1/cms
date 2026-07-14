@@ -26,7 +26,8 @@ class PermissionSeedCommand extends Command
     public function handle(): void
     {
         $this->call('db:seed', [
-            '--class'  => 'PermissionSeeder',
+            '--force' => true,
+            '--class' => 'PermissionSeeder',
         ]);
     }
 }
