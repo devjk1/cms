@@ -2,6 +2,7 @@
 namespace Deployer;
 
 use Dotenv\Dotenv;
+use Illuminate\Support\Str;
 require 'recipe/laravel.php';
 require 'recipe/provision/databases.php';
 require 'recipe/provision/php.php';
@@ -29,12 +30,58 @@ host($_ENV['APP_URL'])
     ->set('db_password', $_ENV['DB_PASSWORD'])
     ->set('php_version', $_ENV['PHP_VERSION'])
     ->set('node_version', $_ENV['NODE_VERSION'])
-    ->set('public_path', 'public');
+    ->set('public_path', 'public')
+    ->set('branch', 'feature/deployer-queues');
 
 // Tasks
 desc('Node version 24');
 task('cms:provision:update_node', function () {
     run("curl -fsSL https://deb.nodesource.com/setup_24.x | sudo -E bash -");
+});
+desc('Supervisor');
+task('cms:provision:install_supervisor', function () {
+    warning('INSTALL SUPERVISOR');
+    run('apt-get install -y supervisor', env: ['DEBIAN_FRONTEND' => 'noninteractive'], timeout: 900);
+});
+task('cms:env:reverb', function () {
+    cd('{{release_or_current_path}}');
+    $appId = random_int(100_000, 999_999);
+    $reverbAppId = 'REVERB_APP_ID=' . $appId;
+    run('echo ' . $reverbAppId . ' | tee -a .env', env: ['DEBIAN_FRONTEND' => 'noninteractive']);
+    $appKey = Str::lower(Str::random(20));
+    $reverbAppKey = 'REVERB_APP_KEY=' . $appKey;
+    run('echo ' . $reverbAppKey . ' | tee -a .env', env: ['DEBIAN_FRONTEND' => 'noninteractive']);
+    $appSecret = Str::lower(Str::random(20));
+    $reverbAppSecret = 'REVERB_APP_SECRET=' . $appSecret;
+    run('echo ' . $reverbAppSecret . ' | tee -a .env', env: ['DEBIAN_FRONTEND' => 'noninteractive']);
+});
+task('cms:supervisor:horizon:config', function () {
+    cd('{{release_or_current_path}}');
+    if (test('[ -e horizon.conf ] && [ ! -e /etc/supervisor/conf.d/horizon.conf ]')) {
+        run('sudo cp horizon.conf /etc/supervisor/conf.d/horizon.conf');
+    }
+});
+task('cms:supervisor:horizon:start', function () {
+    cd('{{release_or_current_path}}');
+    if (test('[ -e /etc/supervisor/conf.d/horizon.conf ]')) {
+        run('sudo supervisorctl reread');
+        run('sudo supervisorctl update');
+        run('sudo supervisorctl start horizon');
+    }
+});
+task('cms:supervisor:reverb:config', function () {
+    cd('{{release_or_current_path}}');
+    if (test('[ -e reverb.conf ] && [ ! -e /etc/supervisor/conf.d/reverb.conf ]')) {
+        run('sudo cp reverb.conf /etc/supervisor/conf.d/reverb.conf');
+    }
+});
+task('cms:supervisor:reverb:start', function () {
+    cd('{{release_or_current_path}}');
+    if (test('[ -e /etc/supervisor/conf.d/reverb.conf ]')) {
+        run('sudo supervisorctl reread');
+        run('sudo supervisorctl update');
+        run('sudo supervisorctl start reverb');
+    }
 });
 desc('Add swap space for low RAM VPS');
 task('cms:add_swapfile', function () {
@@ -56,11 +103,40 @@ task('cms:install_seed', artisan('install:seed'));
 
 desc('Installation and seeding.  Run once instead of vendor/bin/dep deploy.');
 task('installcms', [
-    'deploy',
+    'ask:installcms',
+    'deploy:info',
+    'deploy:setup',
+    'deploy:lock',
+    'deploy:release',
+    'deploy:update_code',
+    'deploy:env',
+    'deploy:shared',
+    'deploy:writable',
+    'deploy:vendors',
+    'artisan:storage:link',
+    'cms:env:reverb',
+    'artisan:optimize',
+    'artisan:migrate',
+    'cms:supervisor:horizon:config',
+    'cms:supervisor:horizon:start',
+    'cms:supervisor:reverb:config',
+    'cms:supervisor:reverb:start',
+    'deploy:symlink',
+    'deploy:unlock',
+    'deploy:cleanup',
+    'deploy:success',
+    'artisan:reload',
+
     'artisan:key:generate',
     'cms:permission_seed',
     'cms:install_seed',
 ]);
+//task('installcms', [
+//    'deploy',
+//    'artisan:key:generate',
+//    'cms:permission_seed',
+//    'cms:install_seed',
+//]);
 task('ask:installcms', function () {
     if (!askConfirmation("Are you sure you want to run 'installcms'?  This command should only be run once.")) {
         throw error("Aborting 'installcms'");
@@ -68,10 +144,38 @@ task('ask:installcms', function () {
 });
 desc('Importing site from csv and seeding.  Run once instead of vendor/bin/dep deploy.');
 task('importcms', [
-    'deploy',
+    'ask:installcms',
+    'deploy:info',
+    'deploy:setup',
+    'deploy:lock',
+    'deploy:release',
+    'deploy:update_code',
+    'deploy:env',
+    'deploy:shared',
+    'deploy:writable',
+    'deploy:vendors',
+    'artisan:storage:link',
+    'cms:env:reverb',
+    'artisan:optimize',
+    'artisan:migrate',
+    'cms:supervisor:horizon:config',
+    'cms:supervisor:horizon:start',
+    'cms:supervisor:reverb:config',
+    'cms:supervisor:reverb:start',
+    'deploy:symlink',
+    'deploy:unlock',
+    'deploy:cleanup',
+    'deploy:success',
+    'artisan:reload',
+
     'artisan:key:generate',
     'cms:permission_seed',
 ]);
+//task('importcms', [
+//    'deploy',
+//    'artisan:key:generate',
+//    'cms:permission_seed',
+//]);
 task('ask:importcms', function () {
     if (!askConfirmation("Are you sure you want to run 'importcms'?  This command should only be run once.")) {
         throw error("Aborting 'importcms'");
@@ -82,14 +186,46 @@ task('ask:provision', function () {
         throw error("Aborting 'provision'");
     }
 });
+desc('Deploy script.');
+task('updatecms', [
+    'deploy:info',
+    'deploy:setup',
+    'deploy:lock',
+    'deploy:release',
+    'deploy:update_code',
+    'deploy:env',
+    'deploy:shared',
+    'deploy:writable',
+    'deploy:vendors',
+    'artisan:storage:link',
+    'artisan:optimize',
+    'artisan:migrate',
+    'npm:install',
+    'npm:build',
+    'deploy:symlink',
+    'deploy:unlock',
+    'deploy:cleanup',
+    'deploy:success',
+    'artisan:queue:restart',
+    'artisan:horizon:terminate',
+    'artisan:reverb:restart',
+    'artisan:reload',
+]);
 
 before('provision', 'ask:provision');
 before('provision:update', 'cms:provision:update_node');
+before('provision:update', 'cms:provision:install_supervisor');
 after('provision', 'cms:add_swapfile');
 
-after('deploy', 'npm:install');
-after('npm:install', 'npm:build');
+after('deploy:symlink', 'npm:install');
+//after('npm:install', 'npm:build');
+//after('npm:build', 'artisan:queue:restart');
+//after('artisan:queue:restart', 'artisan:horizon:terminate');
+//after('artisan:horizon:terminate', 'artisan:reverb:restart');
 
-before('installcms', 'ask:installcms');
-before('importcms', 'ask:importcms');
+//before('installcms', 'ask:installcms');
+//after('deploy:shared', 'cms:supervisor_config');
+//before('importcms', 'ask:importcms');
+//after('deploy:shared', 'cms:supervisor_config');
+
 after('deploy:failed', 'deploy:unlock');
