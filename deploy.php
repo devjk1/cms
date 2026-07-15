@@ -2,7 +2,6 @@
 namespace Deployer;
 
 use Dotenv\Dotenv;
-
 require 'recipe/laravel.php';
 require 'recipe/provision/databases.php';
 require 'recipe/provision/php.php';
@@ -13,9 +12,7 @@ require 'contrib/npm.php';
 $dotenv = Dotenv::createImmutable(__DIR__);
 $dotenv->load();
 // Config
-
 set('repository', 'git@bitbucket.org:jkdev11/cms.git');
-
 add('shared_files', []);
 add('shared_dirs', []);
 add('writable_dirs', []);
@@ -35,20 +32,11 @@ host($_ENV['APP_URL'])
     ->set('public_path', 'public');
 
 // Tasks
+desc('Node version 24');
 task('cms:provision:update_node', function () {
     run("curl -fsSL https://deb.nodesource.com/setup_24.x | sudo -E bash -");
 });
-
-desc('Migrate and seed database for a new website without admin user.');
-task('cms:migrate', artisan('install:migrate'));
-
-task('cms:deploy:npm_build', function () {
-    cd('{{release_path}}');
-    run('npm ci');
-    run('npm run build');
-})
-    ->verbose();
-
+desc('Add swap space for low RAM VPS');
 task('cms:add_swapfile', function () {
     set('remote_user', get('provision_user'));
 
@@ -63,19 +51,45 @@ task('cms:add_swapfile', function () {
     run('echo vm.swappiness=10 | tee -a /etc/sysctl.conf', env: ['DEBIAN_FRONTEND' => 'noninteractive']);
     run('echo vm.vfs_cache_pressure=50 | tee -a /etc/sysctl.conf', env: ['DEBIAN_FRONTEND' => 'noninteractive']);
 });
+task('cms:permission_seed', artisan('permission:seed'));
+task('cms:install_seed', artisan('install:seed'));
 
-task('deploycms', [
-    'deploy:prepare',
-    'deploy:vendors',
-    'cms:deploy:npm_build',
-    'artisan:storage:link',
+desc('Installation and seeding.  Run once instead of vendor/bin/dep deploy.');
+task('installcms', [
+    'deploy',
     'artisan:key:generate',
-    'artisan:optimize',
-    'cms:migrate',
-    'deploy:publish',
-    'artisan:reload',
+    'cms:permission_seed',
+    'cms:install_seed',
 ]);
+task('ask:installcms', function () {
+    if (!askConfirmation("Are you sure you want to run 'installcms'?  This command should only be run once.")) {
+        throw error("Aborting 'installcms'");
+    }
+});
+desc('Importing site from csv and seeding.  Run once instead of vendor/bin/dep deploy.');
+task('importcms', [
+    'deploy',
+    'artisan:key:generate',
+    'cms:permission_seed',
+]);
+task('ask:importcms', function () {
+    if (!askConfirmation("Are you sure you want to run 'importcms'?  This command should only be run once.")) {
+        throw error("Aborting 'importcms'");
+    }
+});
+task('ask:provision', function () {
+    if (!askConfirmation("Are you sure you want to run 'provision'?  This command should only be run once.")) {
+        throw error("Aborting 'provision'");
+    }
+});
 
+before('provision', 'ask:provision');
 before('provision:update', 'cms:provision:update_node');
 after('provision', 'cms:add_swapfile');
+
+after('deploy', 'npm:install');
+after('npm:install', 'npm:build');
+
+before('installcms', 'ask:installcms');
+before('importcms', 'ask:importcms');
 after('deploy:failed', 'deploy:unlock');
