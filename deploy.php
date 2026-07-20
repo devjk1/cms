@@ -30,8 +30,7 @@ host($_ENV['APP_URL'])
     ->set('db_password', $_ENV['DB_PASSWORD'])
     ->set('php_version', $_ENV['PHP_VERSION'])
     ->set('node_version', $_ENV['NODE_VERSION'])
-    ->set('public_path', 'public')
-    ->set('branch', 'feature/deployer-queues');
+    ->set('public_path', 'public');
 
 // Tasks
 desc('Node version 24');
