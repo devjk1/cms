@@ -39,7 +39,6 @@ task('cms:provision:update_node', function () {
 });
 desc('Supervisor');
 task('cms:provision:install_supervisor', function () {
-    warning('INSTALL SUPERVISOR');
     run('apt-get install -y supervisor', env: ['DEBIAN_FRONTEND' => 'noninteractive'], timeout: 900);
 });
 task('cms:env:reverb', function () {
@@ -125,17 +124,10 @@ task('installcms', [
     'deploy:cleanup',
     'deploy:success',
     'artisan:reload',
-
     'artisan:key:generate',
     'cms:permission_seed',
     'cms:install_seed',
 ]);
-//task('installcms', [
-//    'deploy',
-//    'artisan:key:generate',
-//    'cms:permission_seed',
-//    'cms:install_seed',
-//]);
 task('ask:installcms', function () {
     if (!askConfirmation("Are you sure you want to run 'installcms'?  This command should only be run once.")) {
         throw error("Aborting 'installcms'");
@@ -166,15 +158,9 @@ task('importcms', [
     'deploy:cleanup',
     'deploy:success',
     'artisan:reload',
-
     'artisan:key:generate',
     'cms:permission_seed',
 ]);
-//task('importcms', [
-//    'deploy',
-//    'artisan:key:generate',
-//    'cms:permission_seed',
-//]);
 task('ask:importcms', function () {
     if (!askConfirmation("Are you sure you want to run 'importcms'?  This command should only be run once.")) {
         throw error("Aborting 'importcms'");
@@ -215,16 +201,5 @@ before('provision', 'ask:provision');
 before('provision:update', 'cms:provision:update_node');
 before('provision:update', 'cms:provision:install_supervisor');
 after('provision', 'cms:add_swapfile');
-
-after('deploy:symlink', 'npm:install');
-//after('npm:install', 'npm:build');
-//after('npm:build', 'artisan:queue:restart');
-//after('artisan:queue:restart', 'artisan:horizon:terminate');
-//after('artisan:horizon:terminate', 'artisan:reverb:restart');
-
-//before('installcms', 'ask:installcms');
-//after('deploy:shared', 'cms:supervisor_config');
-//before('importcms', 'ask:importcms');
-//after('deploy:shared', 'cms:supervisor_config');
 
 after('deploy:failed', 'deploy:unlock');
