@@ -33,6 +33,10 @@ host($_ENV['APP_URL'])
     ->set('public_path', 'public');
 
 // Tasks
+task('cms:info:branch', function () {
+    $branch = get('branch');
+    info('Git branch: ' . $branch);
+});
 desc('Node version 24');
 task('cms:provision:update_node', function () {
     run("curl -fsSL https://deb.nodesource.com/setup_24.x | sudo -E bash -");
@@ -108,11 +112,11 @@ task('installcms', [
     'deploy:release',
     'deploy:update_code',
     'deploy:env',
+    'cms:env:reverb',
     'deploy:shared',
     'deploy:writable',
     'deploy:vendors',
     'artisan:storage:link',
-    'cms:env:reverb',
     'artisan:optimize',
     'artisan:migrate',
     'cms:supervisor:horizon:config',
@@ -142,11 +146,11 @@ task('importcms', [
     'deploy:release',
     'deploy:update_code',
     'deploy:env',
+    'cms:env:reverb',
     'deploy:shared',
     'deploy:writable',
     'deploy:vendors',
     'artisan:storage:link',
-    'cms:env:reverb',
     'artisan:optimize',
     'artisan:migrate',
     'cms:supervisor:horizon:config',
@@ -198,6 +202,7 @@ task('updatecms', [
 ]);
 
 before('provision', 'ask:provision');
+after('provision:configure', 'cms:info:branch');
 before('provision:update', 'cms:provision:update_node');
 before('provision:update', 'cms:provision:install_supervisor');
 after('provision', 'cms:add_swapfile');
